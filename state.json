@@ -744,6 +744,41 @@
       "hash": "6629d4d5b24cd72075c37bae7b497da78344f04818e66af00887702359b3d6b8",
       "question_hash": "b96631cf6bf5488682d36e5eb6bd7e3e04a970b716ac81cced21bcd1db3115c6",
       "answer_hash": "68b5c0c473f367b1f029afbf29c949b5fa364326d1cc13aec75a0dc02fb186ba"
+    },
+    "585": {
+      "hash": "00be67b8e69b840b88908e78f92cefd7e7925ab80a805832e4bffccd7a4b7b43",
+      "question_hash": "70f704adb369fb213a14c16ddf5f5f19107b49faba9fff4f73203f8758f9ddf7",
+      "answer_hash": "7072f8435799982c2605e46beadfc2b9f5cfbd1287cc279fd67373c276df6049"
+    },
+    "586": {
+      "hash": "0901c46e17c93c1d0e33be6ae6ddadb43b207a5f922ad56149af2673c5c8c456",
+      "question_hash": "fc5217683787c82171792c1b8e6985776e0e9970fc5c470f1c94ed30db139413",
+      "answer_hash": "810973a1b0ad2c4dc5fe1304fec8decbbd04001132a24790cb0e097b9ce2a6fe"
+    },
+    "587": {
+      "hash": "d7ebc9a7cc711a7d534541cca1954db9c0d451791013159e79183f5ae78bb32e",
+      "question_hash": "7e5433517e5bc26160aa295ae7859ea320505f085078a4bf07af8402ed86fa9f",
+      "answer_hash": "ab212011425872d3c1ee7252c86ba64f811a0658b44937ebcf2378b4b882967a"
+    },
+    "588": {
+      "hash": "449a3510954c16edfcaceb6eb8b1669c6166577893c055d7a976c8bbf537d3b0",
+      "question_hash": "8e3f590a813295c0f5f63026b4955475f4bf6c81c8f10ba428c3193a841cf86d",
+      "answer_hash": "57d3659f4fcac60435cae3e02ff1491cd1b35adeeb6571969359e78de57dd1d1"
+    },
+    "589": {
+      "hash": "6027bb466a6abaf8affd5db6ca44c0baa9161c10550953ed2fed5e087eecf45b",
+      "question_hash": "d98ae48bd7c6b486a1074140ba32689482e16b5f65e16295c27987c6bae41e04",
+      "answer_hash": "7ba302204302447443fdc89076f0144a9fcf31488a6dd5428fb68c51939fa09b"
+    },
+    "590": {
+      "hash": "685a6309146de78162387bd90e973646928bc2f106f8b1e828080cc0841a448e",
+      "question_hash": "59d5401597599bb811c19dff8cade702ea9de404aa0c2561fbd6adfdd0ff5899",
+      "answer_hash": "1f0257aedc3bcd5e4bf6c09811735fa88d1497801c04d14c8823904a071cc8fd"
+    },
+    "591": {
+      "hash": "b7e951738b09052c0994dd7887634c4affd6bf3b5f5567fb0425be0ce6f1a70b",
+      "question_hash": "c04781051257110364a38ee2b6d4863c06ab4b0bd15daeba800483e6d645cd98",
+      "answer_hash": "cc2a59c178ce4a2bd99cdc0eac23396a5efbccb5d823104b3f911bf0fb93f191"
     }
   },
   "events": [
@@ -2046,9 +2081,149 @@
           "Gracias por la sugerencia. -DANIEL"
         ]
       ]
+    },
+    {
+      "guid": "ivrea:585:00be67b8e69b840b88908e78f92cefd7e7925ab80a805832e4bffccd7a4b7b43:2026-11-28T20:06:29.843294+00:00",
+      "id": "585",
+      "kind": "new",
+      "url": "https://www.editorialivrea.com/ESP/preguntas/comment-page-9/#comment-585",
+      "detected": "2026-11-28T20:06:29.843294+00:00",
+      "date": "2026-11-28T20:06:29.843294+00:00",
+      "author": "Jorge",
+      "published": "2026-11-25T22:06:03+00:00",
+      "segments": [
+        [
+          "q",
+          "Buenas ivrea, se que estoy escribiendo mucho por aquí 😅, pero en esta ocasión me gustaría dar un par de recomendaciones para traer aquí a España o por lo menos que a mí me gustaría ver. Es un manga y una novela ligera, el manga es: Futari bus, tiene 4 tomos en Japón actualmente por lo que ahora mismo lo veo un poco complicado pero como es serie abierta para un futuro estaría bien, y la novela ligera es la novela ligera: otonari no tenshi sama, el manga está licenciado en España y si con la novela de classroom of the elite os va bien y os animáis a traer más novelas esta es una recomendación que yo os dejo. Muchas gracias ivrea 😄"
+        ],
+        [
+          "a",
+          "Gracias por las sugerencias. -DANIEL"
+        ]
+      ]
+    },
+    {
+      "guid": "ivrea:586:0901c46e17c93c1d0e33be6ae6ddadb43b207a5f922ad56149af2673c5c8c456:2026-11-28T20:06:29.843294+00:00",
+      "id": "586",
+      "kind": "new",
+      "url": "https://www.editorialivrea.com/ESP/preguntas/comment-page-10/#comment-586",
+      "detected": "2026-11-28T20:06:29.843294+00:00",
+      "date": "2026-11-28T20:06:29.843294+00:00",
+      "author": "Javier",
+      "published": "2026-11-26T16:50:32+00:00",
+      "segments": [
+        [
+          "q",
+          "Buenas, Ivrea,\nEntiendo el enfado con el día que os dieron para presentar en el Salón (que según comentan otras editoriales, se podía seleccionar el dia pero no la hora), pero sinceramente creo que trasladar la presentación al 23 de diciembre consigue exactamente el efecto contrario al que buscáis.\nNo acabo de entender por qué os borrais de la presentación del 6 de diciembre (que mucha gente estaba esperando) por una supuesta pérdida de público, cuando un 23 de diciembre la mayoría de la gente tiene la cabeza en Nochebuena, en los últimos preparativos o viajando a casa. Me parece, con mucho, el peor día posible para hacer una presentación de este tipo.\nEspero que lo reconsideréis.\nUn saludo."
+        ],
+        [
+          "a",
+          "Antes que nada, déjame aclarar que, en nuestro caso, no nos dieron la posibilidad de elegir el día de la presentación. No me cabe duda de que a otras editoriales sí se lo habrán permitido como dices, ya que parece que existen ciertos favoritismos bastante evidentes. Pero, en cualquier caso, es algo comprensible: varias de las editoriales participantes son también propietarias de la empresa que organiza el evento, así que resulta lógico que se dé prioridad a sus propios intereses y a aquellas empresas que no perciban como una competencia directa. No digo esto como una queja (¡no somos comunistas, jajaja!), sino simplemente como una descripción de la situación para que se entienda mejor el contexto.\nEn cuanto a que finalmente hayamos elegido el 23 de diciembre para realizar la presentación, siento de verdad si la fecha no es la que te habría venido mejor. En cualquier caso, al tratarse de una presentación que quedará disponible en Youtube, podrás verla en diferido cuando te venga bien y dispongas del tiempo necesario para disfrutarla\nPrecisamente, una de las razones por las que hemos elegido esa fecha es que queremos asegurarnos de contar con el tiempo suficiente para preparar algo que esté a la altura y que aproveche el medio en el que será hecha. Al ser algo para ver en una pantalla estamos preparando vídeos específicos para cada una de las series que vamos a anunciar, con el objetivo de explicar bien de qué trata cada una y mostrar todos sus detalles. No queremos que sea simplemente una charla acompañada de unas cuantas imágenes estáticas, como podría haber sido en la feria, sino aprovechar de verdad todas las posibilidades que nos ofrece el formato audiovisual para hacer una presentación mucho más completa, atractiva y cuidada.\nEspero que puedas entenderlo y, sobre todo, que cuando tengas ocasión de verla, disfrutes de todo el trabajo que estamos poniendo en prepararla. Si alguno de vosotros que lee esto necesita el link del stream que será el 23 de Diciembre a las 21h es este: https://www.youtube.com/IvreaEspaña -DANIEL"
+        ]
+      ]
+    },
+    {
+      "guid": "ivrea:587:d7ebc9a7cc711a7d534541cca1954db9c0d451791013159e79183f5ae78bb32e:2026-11-28T20:06:29.843294+00:00",
+      "id": "587",
+      "kind": "new",
+      "url": "https://www.editorialivrea.com/ESP/preguntas/comment-page-10/#comment-587",
+      "detected": "2026-11-28T20:06:29.843294+00:00",
+      "date": "2026-11-28T20:06:29.843294+00:00",
+      "author": "Ari",
+      "published": "2026-11-26T22:47:16+00:00",
+      "segments": [
+        [
+          "q",
+          "¿pensais licenciar el nuevo manga de la nueva película de Madoka Mágica?"
+        ],
+        [
+          "a",
+          "Es altamente probable, me consta que el equipo de derechos está valorándolo y hablando con la editorial japonesa. -DANIEL"
+        ]
+      ]
+    },
+    {
+      "guid": "ivrea:588:449a3510954c16edfcaceb6eb8b1669c6166577893c055d7a976c8bbf537d3b0:2026-11-28T20:06:29.843294+00:00",
+      "id": "588",
+      "kind": "new",
+      "url": "https://www.editorialivrea.com/ESP/preguntas/comment-page-10/#comment-588",
+      "detected": "2026-11-28T20:06:29.843294+00:00",
+      "date": "2026-11-28T20:06:29.843294+00:00",
+      "author": "Juan Vicente",
+      "published": "2026-11-27T19:36:50+00:00",
+      "segments": [
+        [
+          "q",
+          "¡Hola! Con la buena racha de rescates de clásicos de los 90 que tenéis en catálogo y aprovechando que ya trabajáis habitualmente con el universo de Masami Kurumada (Next Dimension, Lost Canvas, etc.), ¿hay alguna posibilidad de que rescatéis B’t X? En España lleva más de 20 años incompleta desde que cerró Otakuland en el tomo 8 y la edición bunkoban de 8 tomos sería una joya para vuestro catálogo. ¡Muchos la compraríamos sin dudar!"
+        ],
+        [
+          "a",
+          "A día de hoy, no es posible publicar B’tX en ningún lugar del mundo. Sus derechos llevan años en una especie de limbo, después de haber pasado por varias editoriales japonesas, hasta el punto de que actualmente ninguna parece tenerlos en su poder. Me consta que nuestros compañeros de Ivrea Argentina llevan cerca de diez años intentando encontrar la manera de hacerse con la licencia para publicarla, pero, por desgracia, tampoco lo han conseguido. -DANIEL"
+        ]
+      ]
+    },
+    {
+      "guid": "ivrea:589:6027bb466a6abaf8affd5db6ca44c0baa9161c10550953ed2fed5e087eecf45b:2026-11-28T20:06:29.843294+00:00",
+      "id": "589",
+      "kind": "new",
+      "url": "https://www.editorialivrea.com/ESP/preguntas/comment-page-10/#comment-589",
+      "detected": "2026-11-28T20:06:29.843294+00:00",
+      "date": "2026-11-28T20:06:29.843294+00:00",
+      "author": "Juan Vicente",
+      "published": "2026-11-27T20:17:31+00:00",
+      "segments": [
+        [
+          "q",
+          "¡Hola! Con lo bien que funcionan en vuestro catálogo las comedias románticas y series míticas de los años 2000, ¿habéis pensado alguna vez en licenciar UFO Princess Valkyrie (Enban Kōjo Warukyūre), del dúo Kaishaku? Son solo 11 tomos de Square Enix, su anime fue muy querido por los fans de esa época y el manga sigue inédito en España. ¡Encajaría de maravilla en vuestra línea!"
+        ],
+        [
+          "a",
+          "Gracias por sugerir. -DANIEL"
+        ]
+      ]
+    },
+    {
+      "guid": "ivrea:590:685a6309146de78162387bd90e973646928bc2f106f8b1e828080cc0841a448e:2026-11-28T20:06:29.843294+00:00",
+      "id": "590",
+      "kind": "new",
+      "url": "https://www.editorialivrea.com/ESP/preguntas/comment-page-10/#comment-590",
+      "detected": "2026-11-28T20:06:29.843294+00:00",
+      "date": "2026-11-28T20:06:29.843294+00:00",
+      "author": "Misuki Alvarado",
+      "published": "2026-11-28T10:40:17+00:00",
+      "segments": [
+        [
+          "q",
+          "on trobu el manga Takagi-san ?"
+        ],
+        [
+          "a",
+          "Si no encuentras Takagi-San en las tiendas de tu ciudad puedes comprarla en nuestra tienda online: https://www.lacomiqueria.com/shonen/takagi-san-experta-en-bromas-pesadas.html con envío gratuíto o incluso en Amazon. Alternativamente puedes pedirle a cualquier librería especializada que te lo encargue. Aquí en nuestra web están las direcciones de todos para que busques en el mapa las que te sean más convenientes: https://www.editorialivrea.com/ESP/donde-comprar/ -DANIEL"
+        ]
+      ]
+    },
+    {
+      "guid": "ivrea:591:b7e951738b09052c0994dd7887634c4affd6bf3b5f5567fb0425be0ce6f1a70b:2026-11-28T20:06:29.843294+00:00",
+      "id": "591",
+      "kind": "new",
+      "url": "https://www.editorialivrea.com/ESP/preguntas/comment-page-10/#comment-591",
+      "detected": "2026-11-28T20:06:29.843294+00:00",
+      "date": "2026-11-28T20:06:29.843294+00:00",
+      "author": "Linderkin",
+      "published": "2026-11-28T11:19:14+00:00",
+      "segments": [
+        [
+          "q",
+          "¡Hola!\n\nMe gustaría pedir la licencia del manga de Eromanga Sensei (エロマンガ先生), escrito por Tsukasa Fushimi e ilustrado por Rin (publicado en Japón por ASCII Media Works / Kadokawa, serie cerrada de 12 tomos).\n\nComo ya publicasteis Oreimo del mismo autor, encajaría genial en vuestro catálogo.\n\n¡Muchas gracias!"
+        ],
+        [
+          "a",
+          "Ya, pero lo de Oreimo fue hace diez años y, además, fue un fracaso de ventas. No es precisamente el tipo de título que querríamos sumar a nuestro catálogo. Sinceramente, veo poco posible lo que sugieres. Lo siento. -DANIEL"
+        ]
+      ]
     }
   ],
   "initialised": true,
   "version": 7,
-  "last_success": "2026-11-27T10:54:03.723776+00:00"
+  "last_success": "2026-11-28T20:06:29.843294+00:00"
 }
