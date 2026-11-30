@@ -751,9 +751,9 @@
       "answer_hash": "7072f8435799982c2605e46beadfc2b9f5cfbd1287cc279fd67373c276df6049"
     },
     "586": {
-      "hash": "0901c46e17c93c1d0e33be6ae6ddadb43b207a5f922ad56149af2673c5c8c456",
+      "hash": "e10d2c50127c11c11359aadbd73ecb44af9a75c8d696ea9603e8394180113559",
       "question_hash": "fc5217683787c82171792c1b8e6985776e0e9970fc5c470f1c94ed30db139413",
-      "answer_hash": "810973a1b0ad2c4dc5fe1304fec8decbbd04001132a24790cb0e097b9ce2a6fe"
+      "answer_hash": "9fe202544a135bcd8fe0357fe81e4fec6a9f8e3c12cfede18b5f6bb6940585c6"
     },
     "587": {
       "hash": "d7ebc9a7cc711a7d534541cca1954db9c0d451791013159e79183f5ae78bb32e",
@@ -2221,9 +2221,29 @@
           "Ya, pero lo de Oreimo fue hace diez años y, además, fue un fracaso de ventas. No es precisamente el tipo de título que querríamos sumar a nuestro catálogo. Sinceramente, veo poco posible lo que sugieres. Lo siento. -DANIEL"
         ]
       ]
+    },
+    {
+      "guid": "ivrea:586:e10d2c50127c11c11359aadbd73ecb44af9a75c8d696ea9603e8394180113559:2026-11-30T01:25:50.294860+00:00",
+      "id": "586",
+      "kind": "updated",
+      "url": "https://www.editorialivrea.com/ESP/preguntas/comment-page-10/#comment-586",
+      "detected": "2026-11-30T01:25:50.294860+00:00",
+      "date": "2026-11-30T01:25:50.294860+00:00",
+      "author": "Javier",
+      "published": "2026-11-26T16:50:32+00:00",
+      "segments": [
+        [
+          "q",
+          "Buenas, Ivrea,\nEntiendo el enfado con el día que os dieron para presentar en el Salón (que según comentan otras editoriales, se podía seleccionar el dia pero no la hora), pero sinceramente creo que trasladar la presentación al 23 de diciembre consigue exactamente el efecto contrario al que buscáis.\nNo acabo de entender por qué os borrais de la presentación del 6 de diciembre (que mucha gente estaba esperando) por una supuesta pérdida de público, cuando un 23 de diciembre la mayoría de la gente tiene la cabeza en Nochebuena, en los últimos preparativos o viajando a casa. Me parece, con mucho, el peor día posible para hacer una presentación de este tipo.\nEspero que lo reconsideréis.\nUn saludo."
+        ],
+        [
+          "a",
+          "Antes que nada, déjame aclarar que, en nuestro caso, no nos dieron la posibilidad de elegir el día de la presentación. No me cabe duda de que a otras editoriales sí se lo habrán permitido como dices, ya que parece que existen ciertos favoritismos bastante evidentes. Pero, en cualquier caso, es algo comprensible: varias de las editoriales participantes son también propietarias de la empresa que organiza el evento, así que resulta lógico que se dé prioridad a sus propios intereses y a aquellas empresas que no perciban como una competencia directa. No digo esto como una queja (¡no somos comunistas, jajaja!), sino simplemente como una descripción de la situación para que se entienda mejor el contexto.\nEn cuanto a que finalmente hayamos elegido el 23 de diciembre para realizar la presentación, siento de verdad si la fecha no es la que te habría venido mejor. En cualquier caso, al tratarse de una presentación que quedará disponible en Youtube, podrás verla en diferido cuando te venga bien y dispongas del tiempo necesario para disfrutarla.\nPrecisamente, una de las razones por las que hemos elegido esa fecha es que queremos asegurarnos de contar con el tiempo suficiente para preparar algo que esté a la altura y que aproveche el medio en el que será hecha. Al ser algo para ver en una pantalla estamos preparando reels específicos para cada una de las series que vamos a anunciar, con el objetivo de explicar bien de qué trata cada una y mostrar todos sus detalles. No queremos que sea simplemente una charla acompañada de unas cuantas imágenes estáticas, como podría haber sido en la feria, sino aprovechar de verdad todas las posibilidades que nos ofrece el formato audiovisual para hacer una presentación mucho más completa, atractiva y cuidada.\nEspero que puedas entenderlo y, sobre todo, que cuando tengas ocasión de verla, disfrutes de todo el trabajo que estamos poniendo en prepararla. Si alguno de vosotros que lee esto necesita el link del stream que será el 23 de Diciembre a las 21h es este: https://www.youtube.com/IvreaEspaña -DANIEL"
+        ]
+      ]
     }
   ],
   "initialised": true,
   "version": 7,
-  "last_success": "2026-11-28T20:06:29.843294+00:00"
+  "last_success": "2026-11-30T01:25:50.294860+00:00"
 }
