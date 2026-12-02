@@ -771,14 +771,29 @@
       "answer_hash": "7ba302204302447443fdc89076f0144a9fcf31488a6dd5428fb68c51939fa09b"
     },
     "590": {
-      "hash": "685a6309146de78162387bd90e973646928bc2f106f8b1e828080cc0841a448e",
+      "hash": "1afb3d1b7fe301de6995d4a639399734c7c550bddd0e0479cabe792ea03a1c6c",
       "question_hash": "59d5401597599bb811c19dff8cade702ea9de404aa0c2561fbd6adfdd0ff5899",
-      "answer_hash": "1f0257aedc3bcd5e4bf6c09811735fa88d1497801c04d14c8823904a071cc8fd"
+      "answer_hash": "76f62c73a4354837a5036459365d076b938e621fb2c6b586ccfeff29ea42ae63"
     },
     "591": {
       "hash": "b7e951738b09052c0994dd7887634c4affd6bf3b5f5567fb0425be0ce6f1a70b",
       "question_hash": "c04781051257110364a38ee2b6d4863c06ab4b0bd15daeba800483e6d645cd98",
       "answer_hash": "cc2a59c178ce4a2bd99cdc0eac23396a5efbccb5d823104b3f911bf0fb93f191"
+    },
+    "592": {
+      "hash": "5b9846ae3bdc872ec7c363f4c4eebfd591b6459f3654312223a63dd0bdafa295",
+      "question_hash": "d1265621b2cadbcc5ceb84d81eec6f9c335478c07860f29c6de0eda66b1491cc",
+      "answer_hash": "43ad581e90f74a0ed99ea188221389d58708e449d03518b00a2b47bdc77abd79"
+    },
+    "593": {
+      "hash": "c6dbeb90f8e5df4f30b0e24799b65119b2ecc3b09c8cbb02aee0fd48072152bc",
+      "question_hash": "229d8de1aff9d49f679b5041c1d5e11117c8465822c3231be9547eabdd882d56",
+      "answer_hash": "81c85c22c8f2ef822e78bc495f2232610015f5beff4a52b5bcf2d829d22c95b6"
+    },
+    "594": {
+      "hash": "a22f63d273a83f08414cafb80cfa62b22a640b96cd57c0ca12790e3387d8296a",
+      "question_hash": "b54de47fc7cf7a1cdfc4b628a40908b876bec29471d180f758040b7708255f01",
+      "answer_hash": "2db9701e76e1b84ec9311f4e7b20375ef9399664ee5b246a9dfa1f992ac96290"
     }
   },
   "events": [
@@ -2241,9 +2256,89 @@
           "Antes que nada, déjame aclarar que, en nuestro caso, no nos dieron la posibilidad de elegir el día de la presentación. No me cabe duda de que a otras editoriales sí se lo habrán permitido como dices, ya que parece que existen ciertos favoritismos bastante evidentes. Pero, en cualquier caso, es algo comprensible: varias de las editoriales participantes son también propietarias de la empresa que organiza el evento, así que resulta lógico que se dé prioridad a sus propios intereses y a aquellas empresas que no perciban como una competencia directa. No digo esto como una queja (¡no somos comunistas, jajaja!), sino simplemente como una descripción de la situación para que se entienda mejor el contexto.\nEn cuanto a que finalmente hayamos elegido el 23 de diciembre para realizar la presentación, siento de verdad si la fecha no es la que te habría venido mejor. En cualquier caso, al tratarse de una presentación que quedará disponible en Youtube, podrás verla en diferido cuando te venga bien y dispongas del tiempo necesario para disfrutarla.\nPrecisamente, una de las razones por las que hemos elegido esa fecha es que queremos asegurarnos de contar con el tiempo suficiente para preparar algo que esté a la altura y que aproveche el medio en el que será hecha. Al ser algo para ver en una pantalla estamos preparando reels específicos para cada una de las series que vamos a anunciar, con el objetivo de explicar bien de qué trata cada una y mostrar todos sus detalles. No queremos que sea simplemente una charla acompañada de unas cuantas imágenes estáticas, como podría haber sido en la feria, sino aprovechar de verdad todas las posibilidades que nos ofrece el formato audiovisual para hacer una presentación mucho más completa, atractiva y cuidada.\nEspero que puedas entenderlo y, sobre todo, que cuando tengas ocasión de verla, disfrutes de todo el trabajo que estamos poniendo en prepararla. Si alguno de vosotros que lee esto necesita el link del stream que será el 23 de Diciembre a las 21h es este: https://www.youtube.com/IvreaEspaña -DANIEL"
         ]
       ]
+    },
+    {
+      "guid": "ivrea:590:1afb3d1b7fe301de6995d4a639399734c7c550bddd0e0479cabe792ea03a1c6c:2026-12-02T16:08:35.878463+00:00",
+      "id": "590",
+      "kind": "updated",
+      "url": "https://www.editorialivrea.com/ESP/preguntas/comment-page-10/#comment-590",
+      "detected": "2026-12-02T16:08:35.878463+00:00",
+      "date": "2026-12-02T16:08:35.878463+00:00",
+      "author": "Misuki Alvarado",
+      "published": "2026-11-28T10:40:17+00:00",
+      "segments": [
+        [
+          "q",
+          "on trobu el manga Takagi-san ?"
+        ],
+        [
+          "a",
+          "Si no encuentras Takagi-San en las tiendas de tu ciudad puedes comprarla en nuestra tienda online: https://www.lacomiqueria.com/shonen/takagi-san-experta-en-bromas-pesadas.html con envío gratuíto o incluso en Amazon. Alternativamente puedes pedirle a cualquier librería especializada que te lo encargue. Aquí en nuestra web están las direcciones de todas para que busques en el mapa las que te sean más convenientes: https://www.editorialivrea.com/ESP/donde-comprar/ -DANIEL"
+        ]
+      ]
+    },
+    {
+      "guid": "ivrea:592:5b9846ae3bdc872ec7c363f4c4eebfd591b6459f3654312223a63dd0bdafa295:2026-12-02T16:08:35.878463+00:00",
+      "id": "592",
+      "kind": "new",
+      "url": "https://www.editorialivrea.com/ESP/preguntas/comment-page-10/#comment-592",
+      "detected": "2026-12-02T16:08:35.878463+00:00",
+      "date": "2026-12-02T16:08:35.878463+00:00",
+      "author": "Angello",
+      "published": "2026-11-29T13:52:16+00:00",
+      "segments": [
+        [
+          "q",
+          "Hola, existe alguna probabilidad de que publiquen el manga de Beelzebub?"
+        ],
+        [
+          "a",
+          "Muchas gracias por la sugerencia! Si te gusta tanto esa obra, te recomendaría echar un vistazo a Cosmos, del mismo autor, que estamos publicando actualmente y es muy buena: https://www.lacomiqueria.com/seinen/cosmos.html. Si consigue el éxito suficiente, quizá nos abra la puerta a publicar también otras obras anteriores del autor. ¡Ojalá sea así! Aunque, por supuesto, todo dependerá de la acogida que tenga entre los lectores. -DANIEL"
+        ]
+      ]
+    },
+    {
+      "guid": "ivrea:593:c6dbeb90f8e5df4f30b0e24799b65119b2ecc3b09c8cbb02aee0fd48072152bc:2026-12-02T16:08:35.878463+00:00",
+      "id": "593",
+      "kind": "new",
+      "url": "https://www.editorialivrea.com/ESP/preguntas/comment-page-10/#comment-593",
+      "detected": "2026-12-02T16:08:35.878463+00:00",
+      "date": "2026-12-02T16:08:35.878463+00:00",
+      "author": "Javier",
+      "published": "2026-11-29T17:43:04+00:00",
+      "segments": [
+        [
+          "q",
+          "Hola buenas, me hace gracia el dato de que a veces cuando preguntan por licencias decis la muletilla de que no podeis revelar nada pero otras decis que lo estais hablando con la editorial y todo eso. Perdonad mi ignorancia pero es esto segundo con series ya licenciadas y referidos a titulos de la misma franquicia? O que os conviene a veces revelar y otra no?"
+        ],
+        [
+          "a",
+          "El 99,9 % de las veces en las que podemos dar una respuesta más concreta o certera se debe, por un lado, a que se trata de obras cuyos derechos únicamente podríamos conseguir nosotros (porque ya hemos publicado la serie en otro formato, porque es un spin-off, una continuación, etc.) y, por otro, a que son obras que, por distintas circunstancias, no nos resulta posible publicar por motivos comerciales (como en el ejemplo de unos mensajes más abajo, en el que nos piden una serie muy antigua simplemente porque hace 15 o 20 años publicamos otra obra del mismo autor) o de contratación (porque los derechos ya no están disponibles o porque sus dueños japoneses no están interesados en venderlos). En el resto de los casos, lamentablemente, tenemos que recurrir al mensaje habitual que solemos copiar y pegar. ¡Ojalá pudiéramos darte siempre respuestas más concretas!. -DANIEL"
+        ]
+      ]
+    },
+    {
+      "guid": "ivrea:594:a22f63d273a83f08414cafb80cfa62b22a640b96cd57c0ca12790e3387d8296a:2026-12-02T16:08:35.878463+00:00",
+      "id": "594",
+      "kind": "new",
+      "url": "https://www.editorialivrea.com/ESP/preguntas/comment-page-10/#comment-594",
+      "detected": "2026-12-02T16:08:35.878463+00:00",
+      "date": "2026-12-02T16:08:35.878463+00:00",
+      "author": "Jon",
+      "published": "2026-11-30T18:38:52+00:00",
+      "segments": [
+        [
+          "q",
+          "Buenas ivrea eres mi editorial favorita\nMe gustaría ver este manga en vuestros catálogos\nSu título es este\nFuufu Ijou, koibito miman\nY su traduccion al inglés es este\nkoibito miman.; more than a married couple but not lovers.\nMuchos saludos"
+        ],
+        [
+          "a",
+          "Gracias por el comentario y la sugerencia. -DANIEL"
+        ]
+      ]
     }
   ],
   "initialised": true,
   "version": 7,
-  "last_success": "2026-12-01T02:08:39.718854+00:00"
+  "last_success": "2026-12-02T16:08:35.878463+00:00"
 }
