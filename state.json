@@ -794,6 +794,16 @@
       "hash": "a22f63d273a83f08414cafb80cfa62b22a640b96cd57c0ca12790e3387d8296a",
       "question_hash": "b54de47fc7cf7a1cdfc4b628a40908b876bec29471d180f758040b7708255f01",
       "answer_hash": "2db9701e76e1b84ec9311f4e7b20375ef9399664ee5b246a9dfa1f992ac96290"
+    },
+    "595": {
+      "hash": "6c24b4d8aa74e77d5759b0c925bbe8dc866e9e3bf4e57ab626d370f65c65b7d3",
+      "question_hash": "6ae05ca689b1148f25db8a363fdc8c904e5fcbff8f6dc362c69fd656435504ad",
+      "answer_hash": "e25d71eb945ddce8a16a73d67728bbba774584414bb864b80032cc33d09baffc"
+    },
+    "596": {
+      "hash": "0937ed4f5a8281cce72993ddce1a919d2a78635a187f9dc0ccd994b5b2c5f44c",
+      "question_hash": "481a3409fc3d605488879a48d78171ed6b223c4cf10515d9f4f3fe327ed9154c",
+      "answer_hash": "98e612f4cdda24b5e430234b6976e726ac9bc454fb987a4a50ad0f6ea66123c6"
     }
   },
   "events": [
@@ -2334,6 +2344,46 @@
         [
           "a",
           "Gracias por el comentario y la sugerencia. -DANIEL"
+        ]
+      ]
+    },
+    {
+      "guid": "ivrea:595:6c24b4d8aa74e77d5759b0c925bbe8dc866e9e3bf4e57ab626d370f65c65b7d3:2026-12-04T09:42:40.755837+00:00",
+      "id": "595",
+      "kind": "new",
+      "url": "https://www.editorialivrea.com/ESP/preguntas/comment-page-10/#comment-595",
+      "detected": "2026-12-04T09:42:40.755837+00:00",
+      "date": "2026-12-04T09:42:40.755837+00:00",
+      "author": "Jorge",
+      "published": "2026-12-02T19:51:52+00:00",
+      "segments": [
+        [
+          "q",
+          "Buenas ivrea que tal todo? Me paso a decir varias cosas, lo primero agradecer mucho que hayáis traído el manga Moscow2160, la verdad que antes de que lo anunciariais no lo conocía y cuando lo vi anunciado me entraron muchas ganas de comprarlo y tengo que decir que me está gustando muchísimo, la verdad que lo estuve esperando desde su anuncio y entre este, classroom of the elite y las gals no soportan a los otakus este mes ha sido para mí de los mejores si no el mejor . Esto se que lo pregunté hace tiempo pero el segundo tomo de la novela de classroom of the elite sigue programado para febrero o a habido algun cambio? Y ya lo último que quería preguntar es si habrán mangas de romance en vuestros anuncios de diciembre, le tengo muchas expectativas a las nuevas licencias y si hay mangas de romance aún tendré más ganas de que llegue el 23. Muchas gracias por todo y ánimo con lo que queda de semana 😝💪"
+        ],
+        [
+          "a",
+          "¡Gracias por el comentario! Nos hace mucha ilusión que te haya gustado Moscow, es un manga muy bueno y creemos que merece mucho la pena. Sobre la novela de Classroom of the Elite, sí, la idea es que la serie pueda publicarse de forma trimestral, así que estamos trabajando con febrero como fecha de salida del segundo tomo. En cuanto a los anuncios, no me dejan dar pistas… 😛 -DANIEL"
+        ]
+      ]
+    },
+    {
+      "guid": "ivrea:596:0937ed4f5a8281cce72993ddce1a919d2a78635a187f9dc0ccd994b5b2c5f44c:2026-12-04T09:42:40.755837+00:00",
+      "id": "596",
+      "kind": "new",
+      "url": "https://www.editorialivrea.com/ESP/preguntas/comment-page-10/#comment-596",
+      "detected": "2026-12-04T09:42:40.755837+00:00",
+      "date": "2026-12-04T09:42:40.755837+00:00",
+      "author": "Javier",
+      "published": "2026-12-03T11:44:49+00:00",
+      "segments": [
+        [
+          "q",
+          "¡Hola! Quería preguntaros si tenéis pensado licenciar y publicar en España el manga Otogi Bukkoroshiamu (Tales of Destruction / Fairytale Killerseum).\n\nMe parece una obra muy interesante y me encantaría poder coleccionarla en español.\n\n¡Muchas gracias por vuestro trabajo!"
+        ],
+        [
+          "a",
+          "Como sabes no podemos responder a este tipo de consultas, ya que la llegada de nuevos títulos depende de muchos factores y, además, por temas de negociaciones y la cantidad de competidores que hay no nos resulta conveniente hacer público qué obras nos interesan o estamos valorando. Te agradecemos mucho la recomendación. -DANIEL"
         ]
       ]
     }
