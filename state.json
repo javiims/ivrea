@@ -796,14 +796,24 @@
       "answer_hash": "2db9701e76e1b84ec9311f4e7b20375ef9399664ee5b246a9dfa1f992ac96290"
     },
     "595": {
-      "hash": "6c24b4d8aa74e77d5759b0c925bbe8dc866e9e3bf4e57ab626d370f65c65b7d3",
+      "hash": "09d4d7aace36ecedbf6ea4b7d97acefe032354389ebea9195ea33e4259dd3d01",
       "question_hash": "6ae05ca689b1148f25db8a363fdc8c904e5fcbff8f6dc362c69fd656435504ad",
-      "answer_hash": "e25d71eb945ddce8a16a73d67728bbba774584414bb864b80032cc33d09baffc"
+      "answer_hash": "3779fc3a81402fc96b44ffbffeccb392990f8159cbfe95998f433ba6de36d0e4"
     },
     "596": {
       "hash": "0937ed4f5a8281cce72993ddce1a919d2a78635a187f9dc0ccd994b5b2c5f44c",
       "question_hash": "481a3409fc3d605488879a48d78171ed6b223c4cf10515d9f4f3fe327ed9154c",
       "answer_hash": "98e612f4cdda24b5e430234b6976e726ac9bc454fb987a4a50ad0f6ea66123c6"
+    },
+    "597": {
+      "hash": "153d9e8b6073910d1eb0653331ac4aee6d3fee0c13484daf43911113d7fe4204",
+      "question_hash": "61ff22644b31e3455d511140074d6f2a6db9aebf6c5a762561e9600e3b19fcf1",
+      "answer_hash": "475a2b04392387934ea05185e14ab8c4130455e47cfaea643de6912864ef88f8"
+    },
+    "598": {
+      "hash": "c9e143804f976b0aa26fb78850381b8dde2e9e6944dcba2635cbc740501882ef",
+      "question_hash": "5fd3a2017a363e4a9102073d611da27b40745773bb251cbd15bef9c77562ca42",
+      "answer_hash": "9f21a6b76550ff581f071b64a309fab8837e19b0f07899781dc6bc7bf441ee06"
     }
   },
   "events": [
@@ -2384,6 +2394,66 @@
         [
           "a",
           "Como sabes no podemos responder a este tipo de consultas, ya que la llegada de nuevos títulos depende de muchos factores y, además, por temas de negociaciones y la cantidad de competidores que hay no nos resulta conveniente hacer público qué obras nos interesan o estamos valorando. Te agradecemos mucho la recomendación. -DANIEL"
+        ]
+      ]
+    },
+    {
+      "guid": "ivrea:595:09d4d7aace36ecedbf6ea4b7d97acefe032354389ebea9195ea33e4259dd3d01:2026-12-06T17:54:10.854548+00:00",
+      "id": "595",
+      "kind": "updated",
+      "url": "https://www.editorialivrea.com/ESP/preguntas/comment-page-10/#comment-595",
+      "detected": "2026-12-06T17:54:10.854548+00:00",
+      "date": "2026-12-06T17:54:10.854548+00:00",
+      "author": "Jorge",
+      "published": "2026-12-02T19:51:52+00:00",
+      "segments": [
+        [
+          "q",
+          "Buenas ivrea que tal todo? Me paso a decir varias cosas, lo primero agradecer mucho que hayáis traído el manga Moscow2160, la verdad que antes de que lo anunciariais no lo conocía y cuando lo vi anunciado me entraron muchas ganas de comprarlo y tengo que decir que me está gustando muchísimo, la verdad que lo estuve esperando desde su anuncio y entre este, classroom of the elite y las gals no soportan a los otakus este mes ha sido para mí de los mejores si no el mejor . Esto se que lo pregunté hace tiempo pero el segundo tomo de la novela de classroom of the elite sigue programado para febrero o a habido algun cambio? Y ya lo último que quería preguntar es si habrán mangas de romance en vuestros anuncios de diciembre, le tengo muchas expectativas a las nuevas licencias y si hay mangas de romance aún tendré más ganas de que llegue el 23. Muchas gracias por todo y ánimo con lo que queda de semana 😝💪"
+        ],
+        [
+          "a",
+          "¡Gracias por el comentario! Nos hace mucha ilusión que te haya gustado Moscow2160, es un manga muy bueno y creemos que merece mucho la pena. Sobre la novela de Classroom of the Elite, sí, la idea es que la serie pueda publicarse de forma trimestral, así que estamos trabajando con febrero como fecha de salida del segundo tomo. En cuanto a los anuncios, no me dejan dar pistas… 😛 -DANIEL"
+        ]
+      ]
+    },
+    {
+      "guid": "ivrea:597:153d9e8b6073910d1eb0653331ac4aee6d3fee0c13484daf43911113d7fe4204:2026-12-06T17:54:10.854548+00:00",
+      "id": "597",
+      "kind": "new",
+      "url": "https://www.editorialivrea.com/ESP/preguntas/comment-page-10/#comment-597",
+      "detected": "2026-12-06T17:54:10.854548+00:00",
+      "date": "2026-12-06T17:54:10.854548+00:00",
+      "author": "Jose",
+      "published": "2026-12-05T19:52:09+00:00",
+      "segments": [
+        [
+          "q",
+          "Buenas tardes ,espero con ansias vuestro directo porque sois la editorial que más expectativas tengo cuando anunciáis licencias ,si no es mucho pedir podríais dar un abanico de cuantas licencias podemos esperar y ya como petición personal si podemos esperar más romcoms?Muchas gracias!!!!"
+        ],
+        [
+          "a",
+          "Anunciaremos cerca de 20 títulos entre manga y webtoon. Obviamente habrá de todos los géneros. Si alguno de vosotros que lee esto necesita el link del stream que será el 23 de Diciembre a las 21h es este: https://www.youtube.com/IvreaEspaña -DANIEL"
+        ]
+      ]
+    },
+    {
+      "guid": "ivrea:598:c9e143804f976b0aa26fb78850381b8dde2e9e6944dcba2635cbc740501882ef:2026-12-06T17:54:10.854548+00:00",
+      "id": "598",
+      "kind": "new",
+      "url": "https://www.editorialivrea.com/ESP/preguntas/comment-page-10/#comment-598",
+      "detected": "2026-12-06T17:54:10.854548+00:00",
+      "date": "2026-12-06T17:54:10.854548+00:00",
+      "author": "Mauro Farias Cortes",
+      "published": "2026-12-06T02:27:48+00:00",
+      "segments": [
+        [
+          "q",
+          "Hola, cómo están???\n\nAgradecer desde ya su trabajo y amor por lo que hacen. Los insto a no bajar los brazos y seguir creciendo.\n\nSolo tengo una consulta, pero me gustaría saber si hay alguna posibilidad de reimpresión de los Tomos 01,03,05,06,07 y 08 de D.Gray Man llevo tiempo buscándolos.\n\nSaludos y cuídense mucho."
+        ],
+        [
+          "a",
+          "Está previsto reeditar los agotados de Dgrayman en la primer mitad de 2027. Saludos. -DANIEL"
         ]
       ]
     }
