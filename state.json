@@ -814,6 +814,21 @@
       "hash": "c9e143804f976b0aa26fb78850381b8dde2e9e6944dcba2635cbc740501882ef",
       "question_hash": "5fd3a2017a363e4a9102073d611da27b40745773bb251cbd15bef9c77562ca42",
       "answer_hash": "9f21a6b76550ff581f071b64a309fab8837e19b0f07899781dc6bc7bf441ee06"
+    },
+    "599": {
+      "hash": "7ca1f5657a612a59e2a578ab4660c2849771314ec29bf789682fb3148a071966",
+      "question_hash": "f388c7f02a34e2c85a62a264903a83fff4517960b92a91ae9452a48e4822a57f",
+      "answer_hash": "4fba8c4c411e89a85ee6b71dd43b319aaa6b9694cf32255b99b34b86e3d9e7c7"
+    },
+    "600": {
+      "hash": "ebb947fde7f628eddc5552399311dbe43ef42c989a06f9379e5833106a7fe49f",
+      "question_hash": "0e37d1ddf4b553b49327f93bb45d9aa3bc6b2f5df5d0b5ac2cd133412c533cf2",
+      "answer_hash": "bc0e2ce30bb874d749278dbd5d8ab7b93ff078324869105437b2edcdf8e46424"
+    },
+    "601": {
+      "hash": "1e64e5d748a6bc9968b4272bca601a78f8c55ecbf22dd063440fa0ef5880c6ed",
+      "question_hash": "c42362946d9667488d94c544cb256f90e3c5e3c69679253f6361f75e5185088f",
+      "answer_hash": "7ac19dd1c81b0ec17afa1c155054142f8692b2e5f4c45ab22b98c72255bca708"
     }
   },
   "events": [
@@ -2454,6 +2469,66 @@
         [
           "a",
           "Está previsto reeditar los agotados de Dgrayman en la primer mitad de 2027. Saludos. -DANIEL"
+        ]
+      ]
+    },
+    {
+      "guid": "ivrea:599:7ca1f5657a612a59e2a578ab4660c2849771314ec29bf789682fb3148a071966:2026-12-07T22:54:16.976979+00:00",
+      "id": "599",
+      "kind": "new",
+      "url": "https://www.editorialivrea.com/ESP/preguntas/comment-page-10/#comment-599",
+      "detected": "2026-12-07T22:54:16.976979+00:00",
+      "date": "2026-12-07T22:54:16.976979+00:00",
+      "author": "David Baena Tubio",
+      "published": "2026-12-06T16:53:30+00:00",
+      "segments": [
+        [
+          "q",
+          "Hola, buenas tardes\nLo primero agradecer su gran trabajo con las licencias que tienen y la regularidad con la que son publicadas, me gustaría preguntar por si se va a licenciar aquí en España el manga secuela de Shin Mazinger Zero, Shin Mazinger Zero vs el General Negro,ya que ya terminaron los 9 tomos de la precuela hace tiempo\n\nMuchas gracias por su trabajo de nuevo, cuídense"
+        ],
+        [
+          "a",
+          "Tal como hemos comentado muchas veces y la mayoría de gente sabe: en su día Dynamic, la empresa japonesa dueña de los derechos de publicación de todo lo de Go Nagai, cambió de agente y en ese momento decidió darle a otra editorial en España la exclusiva de sus series. Esa es la razón de que nunca saliese esa secuela que mencionas. -DANIEL"
+        ]
+      ]
+    },
+    {
+      "guid": "ivrea:600:ebb947fde7f628eddc5552399311dbe43ef42c989a06f9379e5833106a7fe49f:2026-12-07T22:54:16.976979+00:00",
+      "id": "600",
+      "kind": "new",
+      "url": "https://www.editorialivrea.com/ESP/preguntas/comment-page-10/#comment-600",
+      "detected": "2026-12-07T22:54:16.976979+00:00",
+      "date": "2026-12-07T22:54:16.976979+00:00",
+      "author": "Bella",
+      "published": "2026-12-05T23:15:37+00:00",
+      "segments": [
+        [
+          "q",
+          "Buenas noches!\n\nOs escribí hace unos meses y veo que no respondisteis.\n¿Qué pasa con Junjo Romantica?\nEn la web pusisteis que el tomo 21 saldría en la segunda mitad del año y estamos ya en diciembre.\nSiempre se dice lo mismo: que si la autora esto, que si la autora aquello y, con todo respeto, empieza a sonar a cuento chino puesto que en otros países está muy avanzada.\n¿Habéis pensado en cederle la licencia a una editorial que lo quiera continuar? Porque lo único que se ve, es que licenciáis sin parar y dejáis las series antiguas paradas.\n\nEspero que esta vez me respondáis en lugar de ignorar el comentario por tratarse de una serie que no parece ser muy importante ya, pero que os comprometisteis con ella el día que la licenciasteis.\nY recordad que alargar tanto hace que se pierdan ventas porque sacando uno al año, con suerte, la gente le pierde el hilo.\n\nGracias y un saludo."
+        ],
+        [
+          "a",
+          "Y no, no solemos responder a mensajes que son pura agresividad y que no buscan obtener una respuesta real. Mensajes en los que simplemente se nos exige que cedamos la licencia de una obra a otra editorial (algo que, por otra parte, solo pueden hacer los japoneses) o se nos acusa directamente de mentir en nuestras respuestas. ¿Qué sentido tiene responder a mensajes escritos en ese tono? Evidentemente, ninguna respuesta que podamos dar va a servir de nada. Te mando un saludo y te deseo una vida con menos odio y desconfianza, sentimientos que no aportan nada bueno y que tampoco son precisamente beneficiosos para la salud. -DANIEL"
+        ]
+      ]
+    },
+    {
+      "guid": "ivrea:601:1e64e5d748a6bc9968b4272bca601a78f8c55ecbf22dd063440fa0ef5880c6ed:2026-12-07T22:54:16.976979+00:00",
+      "id": "601",
+      "kind": "new",
+      "url": "https://www.editorialivrea.com/ESP/preguntas/comment-page-10/#comment-601",
+      "detected": "2026-12-07T22:54:16.976979+00:00",
+      "date": "2026-12-07T22:54:16.976979+00:00",
+      "author": "Francisco",
+      "published": "2026-12-07T01:20:35+00:00",
+      "segments": [
+        [
+          "q",
+          "Tienen pensado sacar los tomos de D Gray Man que no tienen stock? Ando pensando en coleccionar la si hay stock si no no, no quiero quedarme a medias xd."
+        ],
+        [
+          "a",
+          "Como ya hemos comentado hace apenas unos mensajes, está previsto reeditar los tomos agotados de D.Gray-man durante la primera mitad de 2027. En cualquier caso, recordemos que es una serie que lleva abierta 22 años en Japón, que no tiene un final en puerta y cuyos últimos tomos salen con una periodicidad de aproximadamente dos años. No es precisamente el panorama ideal si lo que más te importa de todo es lo que comentas. -DANIEL"
         ]
       ]
     }
