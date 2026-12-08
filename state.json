@@ -776,9 +776,9 @@
       "answer_hash": "76f62c73a4354837a5036459365d076b938e621fb2c6b586ccfeff29ea42ae63"
     },
     "591": {
-      "hash": "b7e951738b09052c0994dd7887634c4affd6bf3b5f5567fb0425be0ce6f1a70b",
+      "hash": "e71fc9bb55b906ede30d9f5ac43ccade92cc15609381d804ed986535bc9e8019",
       "question_hash": "c04781051257110364a38ee2b6d4863c06ab4b0bd15daeba800483e6d645cd98",
-      "answer_hash": "cc2a59c178ce4a2bd99cdc0eac23396a5efbccb5d823104b3f911bf0fb93f191"
+      "answer_hash": "01bf2c59a58e6e54cd35e8e932e82ca743d35b170ae52cd9e7630a5c1ea7b107"
     },
     "592": {
       "hash": "5b9846ae3bdc872ec7c363f4c4eebfd591b6459f3654312223a63dd0bdafa295",
@@ -829,6 +829,26 @@
       "hash": "1e64e5d748a6bc9968b4272bca601a78f8c55ecbf22dd063440fa0ef5880c6ed",
       "question_hash": "c42362946d9667488d94c544cb256f90e3c5e3c69679253f6361f75e5185088f",
       "answer_hash": "7ac19dd1c81b0ec17afa1c155054142f8692b2e5f4c45ab22b98c72255bca708"
+    },
+    "602": {
+      "hash": "5b1edf6509098c9ef70d53faa15cca9372379a5541cb3ab3ee0d66c4ad21d46f",
+      "question_hash": "36cea58dac5006384215aa704dceef89f17ae7c326bc260ba66576d1e96bd987",
+      "answer_hash": "146ef456b6ca767e36e86e8465310444bb38e86864d94b1b5f198af7c0bcd8ae"
+    },
+    "603": {
+      "hash": "05c82c0147e7c0f09dda2d25d817b3fe8fe945368ba8360dcf0c81673ee0d4ab",
+      "question_hash": "709bb59ff3bfb04d7be743ac85c6d60bfd67481a28ff059ce3152ed697c9ad01",
+      "answer_hash": "0a6aecbb96d8e07d9c53401f38f6d4532c0de0814b95c406087634a78a225e5a"
+    },
+    "604": {
+      "hash": "6bd25bfb31568f0519a6ac939c21dc21eec9a72ef05a78046db7fe4948dd59dd",
+      "question_hash": "f4d32f9c680d99fa41388059de80e64051870278461412e7c4ef80fe71d98342",
+      "answer_hash": "b4900fbb72270f328817e3014853435ea358cec2e65a1bd8e485e1438686e6a8"
+    },
+    "605": {
+      "hash": "3afa431315551b8a46bc656da259fba39fcc505b5943efbe103772d36a7c8b1a",
+      "question_hash": "11b7395348f639afe5db20340eb2612e515f363fa5e2b7ed49ebffabaa2bab80",
+      "answer_hash": "f77dc7da7f95c8689527d5b66ad077cc3b5d57d79a3f738f0a17043daed07564"
     }
   },
   "events": [
@@ -2529,6 +2549,106 @@
         [
           "a",
           "Como ya hemos comentado hace apenas unos mensajes, está previsto reeditar los tomos agotados de D.Gray-man durante la primera mitad de 2027. En cualquier caso, recordemos que es una serie que lleva abierta 22 años en Japón, que no tiene un final en puerta y cuyos últimos tomos salen con una periodicidad de aproximadamente dos años. No es precisamente el panorama ideal si lo que más te importa de todo es lo que comentas. -DANIEL"
+        ]
+      ]
+    },
+    {
+      "guid": "ivrea:591:e71fc9bb55b906ede30d9f5ac43ccade92cc15609381d804ed986535bc9e8019:2026-12-08T20:30:14.115708+00:00",
+      "id": "591",
+      "kind": "updated",
+      "url": "https://www.editorialivrea.com/ESP/preguntas/comment-page-10/#comment-591",
+      "detected": "2026-12-08T20:30:14.115708+00:00",
+      "date": "2026-12-08T20:30:14.115708+00:00",
+      "author": "Linderkin",
+      "published": "2026-11-28T11:19:14+00:00",
+      "segments": [
+        [
+          "q",
+          "¡Hola!\n\nMe gustaría pedir la licencia del manga de Eromanga Sensei (エロマンガ先生), escrito por Tsukasa Fushimi e ilustrado por Rin (publicado en Japón por ASCII Media Works / Kadokawa, serie cerrada de 12 tomos).\n\nComo ya publicasteis Oreimo del mismo autor, encajaría genial en vuestro catálogo.\n\n¡Muchas gracias!"
+        ],
+        [
+          "a",
+          "Ya, pero lo de Oreimo fue hace 10 años y, además, fue un fracaso de ventas. No es precisamente el tipo de título que querríamos sumar a nuestro catálogo. Sinceramente, veo poco posible lo que sugieres. Lo siento. -DANIEL"
+        ]
+      ]
+    },
+    {
+      "guid": "ivrea:602:5b1edf6509098c9ef70d53faa15cca9372379a5541cb3ab3ee0d66c4ad21d46f:2026-12-08T20:30:14.115708+00:00",
+      "id": "602",
+      "kind": "new",
+      "url": "https://www.editorialivrea.com/ESP/preguntas/comment-page-10/#comment-602",
+      "detected": "2026-12-08T20:30:14.115708+00:00",
+      "date": "2026-12-08T20:30:14.115708+00:00",
+      "author": "Dani",
+      "published": "2026-12-07T13:47:32+00:00",
+      "segments": [
+        [
+          "q",
+          "Buenas,\n\nme he fijado que las novelas de Classroom of the Elite saldran en formato doble. Tambien hicisteis lo mismo con el manga de Dangers in my Heart. Es una politica que ireis implementando poco a poco en todas las licencias? Porque debo admitir que prefiero tenerlas tal y como estan en el formato original y estoy bastante preocupado porque sois la editorial de las que mas cosas espero actualmente.\n\nGracias por el gran trabajo que estais haciendo.\nSaludos."
+        ],
+        [
+          "a",
+          "Hace ya unos 10 años que, dentro del abanico de formatos que manejamos, también tienen cabida los 2en1. Evidentemente, no es algo que vayamos a aplicar de forma generalizada a todas las series, pero sí es un formato al que seguiremos recurriendo con cierta frecuencia, fundamentalmente a la hora de lanzar títulos que están teniendo éxito actualmente, pero que ya cuentan con demasiados tomos publicados en Japón. Por supuesto, su aplicación está condicionada a que la editorial japonesa esté de acuerdo con la propuesta y a que nosotros consideremos que es una buena opción para hacer más atractiva la edición en el caso específico de la serie en cuestión. Entiendo que a futuro los 2en1 continuarán siendo más o menos el mismo porcentaje de entre nuestros lanzamientos que hoy en día. – DANIEL"
+        ]
+      ]
+    },
+    {
+      "guid": "ivrea:603:05c82c0147e7c0f09dda2d25d817b3fe8fe945368ba8360dcf0c81673ee0d4ab:2026-12-08T20:30:14.115708+00:00",
+      "id": "603",
+      "kind": "new",
+      "url": "https://www.editorialivrea.com/ESP/preguntas/comment-page-10/#comment-603",
+      "detected": "2026-12-08T20:30:14.115708+00:00",
+      "date": "2026-12-08T20:30:14.115708+00:00",
+      "author": "nameless",
+      "published": "2026-12-07T15:35:52+00:00",
+      "segments": [
+        [
+          "q",
+          "Tienen pensado traer manhwa bl? Por favor"
+        ],
+        [
+          "a",
+          "Sí, de hecho entre los webtoon/manhwa que vamos a anunciar en nuestro stream de fin de mes hay uno BL muy popular. Si alguno de vosotros que lee esto necesita el link del stream que será el 23 de Diciembre a las 21h es este: https://www.youtube.com/IvreaEspaña -DANIEL"
+        ]
+      ]
+    },
+    {
+      "guid": "ivrea:604:6bd25bfb31568f0519a6ac939c21dc21eec9a72ef05a78046db7fe4948dd59dd:2026-12-08T20:30:14.115708+00:00",
+      "id": "604",
+      "kind": "new",
+      "url": "https://www.editorialivrea.com/ESP/preguntas/comment-page-10/#comment-604",
+      "detected": "2026-12-08T20:30:14.115708+00:00",
+      "date": "2026-12-08T20:30:14.115708+00:00",
+      "author": "Rubén",
+      "published": "2026-12-07T18:01:02+00:00",
+      "segments": [
+        [
+          "q",
+          "¡Buenas! Lo primero, muchas gracias por licenciar Classroom of the Elite y recuperar Haruhi. Como ya he dicho anteriormente, me estoy haciendo ambas colecciones y espero que os funcionen muy bien.\n\nMe gustaría conocer vuestra visión sobre el mercado de las novelas ligeras en España. Me llama la atención que incluso franquicias populares y con adaptaciones animadas de éxito, como Re:Zero o Konosuba, tengan ritmos de publicación bastante espaciados o casi estancados en nuestro país.\n\nSin entrar a valorar las decisiones de otras editoriales, ¿cuáles creéis que son las claves para que una colección de novelas ligeras funcione a largo plazo en España? ¿Hasta qué punto pueden marcar la diferencia factores como el formato, el precio, la periodicidad o las distintas expectativas comerciales de cada editorial?\n\nEn vuestro caso, ¿habéis percibido una evolución favorable del mercado de las novelas ligeras respecto a hace unos años o vuestra apuesta responde principalmente al elevado interés que habéis recibido por títulos concretos como Classroom of the Elite?\n\n¡Un saludo y muchas gracias por vuestro trabajo!"
+        ],
+        [
+          "a",
+          "El factor fundamental es y será siempre que exista interés por la serie en cuestión. Más allá de eso, no creo que pueda darte ninguna otra respuesta a lo que preguntas. ¡Ojalá tuviera respuestas, porque son precisamente las cuestiones que estamos intentando resolver! La realidad es que todos los editores, nosotros incluidos, llevamos tiempo probando diferentes fórmulas para publicar series de novelas japonesas en España, pero, hasta la fecha, ninguna ha demostrado funcionar. Quizá algún día la situación cambie y surja una comunidad de lectores lo suficientemente grande como para dar estabilidad a este tipo de publicaciones. Pero, a día de hoy, sigue siendo un mercado bastante frágil, en el que todavía estamos experimentando y buscando la fórmula adecuada. No hay una respuesta definitiva. Saludos! – DANIEL"
+        ]
+      ]
+    },
+    {
+      "guid": "ivrea:605:3afa431315551b8a46bc656da259fba39fcc505b5943efbe103772d36a7c8b1a:2026-12-08T20:30:14.115708+00:00",
+      "id": "605",
+      "kind": "new",
+      "url": "https://www.editorialivrea.com/ESP/preguntas/comment-page-10/#comment-605",
+      "detected": "2026-12-08T20:30:14.115708+00:00",
+      "date": "2026-12-08T20:30:14.115708+00:00",
+      "author": "Bella",
+      "published": "2026-12-07T21:05:35+00:00",
+      "segments": [
+        [
+          "q",
+          "No, no es pura agresividad. Simplemente que no puedo entender por qué una serie se posterga tanto en España cuando en la mayoría de países van casi a la par con Japón.\nClaro que busco una respuesta real, pero es que siempre es genérica y no responde a la pregunta.\nPor otra parte, me gustaría que me señalarais en qué parte del mensaje os exijo ceder la licencia de Junjo Romantica. Básicamente porque lo escribí e indique en tono de sugerencia.\nY no, no es que acuse de mentir. Es que me parece, como ya dije, demasiado genérico y demasiado curioso que casualmente solo en España la autora dé problemas mientras que en Alemania, si mal no recuerdo, aprueba los tomos a la primera porque está a la par con Japón prácticamente.\n\nDijisteis que para la segunda mitad del año lo sacaríais y ya se acaba el año. Estamos en diciembre y sin novedades desde julio de 2025.\nCreo que en lugar de ofenderse, deberíais poneros en la piel de la gente que espera esos tomos, que sigue la serie desde hace tantos años y que, al igual que otras series, se le diese el mismo trato de favor y se actualizase más a menudo, pues hasta antes de la pandemia, los tomos salían bastante más a menudo y casualmente fue llegar el covid y pararse por años o salir uno anualmente.\nEntendedlo, desespera y os desesperaría si en lugar de editorial fueseis los compradores.\n\nMuchas gracias por tus buenos deseos pero mi vida está perfectamente bien y no odio a nadie. Simplemente pido respuestas de un producto que compro desde que salió.\nY mi salud muy bien también, gracias a Dios. En ese aspecto te deseo lo mismo, Daniel.\n\nUn saludo"
+        ],
+        [
+          "a",
+          "A lo largo de los años he leído este mismo tipo de planteamiento infinidad de veces. Antes de trabajar aquí, ya había visto a Ivrea dar las respuestas más sinceras posibles y, aun así, tener que leer comentarios de lectores afirmando, sin ningún fundamento, que mentimos. Hoy en día, en pleno 2026, con todas las herramientas que tenemos a nuestro alcance para consultar información, como las IA y demás, resulta cuanto menos llamativo que alguien venga a plantearte algo como lo que has escrito. Es decir, ¿cuánto tiempo te puede llevar preguntarle a una IA a qué ritmo se ha publicado la serie en Alemania y desde cuándo? Bastaría con dedicarle 1 minuto para comprobar lo absurda que es la acusación. Verías que la edición alemana comenzó a publicarse casi 10 años antes que la española y que, debido a los problemas de aprobación por parte de la autora, ha llegado a tener intervalos de entre 6 meses y 2 años entre tomo y tomo, exactamente igual que aquí. Lógicamente, si empezaron a publicarla casi 10 años antes, por lento que sea su ritmo y aunque se enfrenten a la misma situación, seguirán llevando ventaja. Esto lo hemos explicado infinidad de veces. Y, aun así, tenemos que seguir leyendo que mentimos o que no respondemos a las cuestiones que se nos plantean. El problema es que, al final, este tipo de actitudes y afirmaciones sin fundamento acaban perjudicando las ventas. Hoy en día nos encontramos no solo con que la serie es un quebradero de cabeza interminable para nosotros y para cualquier otro editor del mundo en lo que respecta a las aprobaciones, sino también con que sus ventas están por los suelos debido a la mala periodicidad y a los lectores que hablan mal de nosotros como editorial por el simple hecho de publicarla siguiendo las condiciones que la propia autora nos impone. Por lo que he hablado con la gente de derechos, creo que preferirían dejar de publicarla, pero desde la editorial japonesa han insistido mucho en que, por favor, sigamos adelante con ella como sea. Imagina que, durante todo este proceso, se pagan facturas de derechos por adelantado y que después, como si tu dinero no valiera absolutamente nada, te aprueban una portada para poder publicar el tomo años y años después de haber realizado el pago. No es una situación agradable, especialmente cuando la serie genera pérdidas por sus bajas ventas actuales y, además, acaba perjudicando nuestra imagen entre los lectores, como queda patente al leerte a ti y a tantas otras personas a las que he visto hacer comentarios similares. Y no, tu mensaje de «dádsela a otra editorial» no fue una «sugerencia» hecha de buen rollo. Si nos pides que seamos sinceros, aplícate también el cuento. -DANIEL"
         ]
       ]
     }
