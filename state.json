@@ -849,6 +849,96 @@
       "hash": "3afa431315551b8a46bc656da259fba39fcc505b5943efbe103772d36a7c8b1a",
       "question_hash": "11b7395348f639afe5db20340eb2612e515f363fa5e2b7ed49ebffabaa2bab80",
       "answer_hash": "f77dc7da7f95c8689527d5b66ad077cc3b5d57d79a3f738f0a17043daed07564"
+    },
+    "606": {
+      "hash": "87494f6bf02791de67f0493c6b1367c62fe448a1da3030a07956551f19e12824",
+      "question_hash": "b559e6453cdb65e84927351a4d27ea813f4f90e620ab555742c1274bdcf3e1d7",
+      "answer_hash": "51bf5e5ec78e217093828a147abe4d32a32c698a5b3b9f09d35d07048031bf17"
+    },
+    "607": {
+      "hash": "4e97f7d2d2b267823680302150fd493e8b2ac9ccc833a5ddc1d52eeb26b5d4f0",
+      "question_hash": "efc587e31cfca12618eb0deb6ef3b90745aab1d97cc6155fae908f0af186a905",
+      "answer_hash": "e662e826da01396238d158df39fe4db7eee406534ad45ed7c7355b3ef2fe3aeb"
+    },
+    "608": {
+      "hash": "d121e5f9a6672c2e28fbaa72210701ca5b7cb7d2ee173db5345078173bf0314c",
+      "question_hash": "367e0f54abf95eeb8d94458f4c8f57fa8fea681cb483a13bdac326be716e75d8",
+      "answer_hash": "af89acc4a51e8c7e697a532ebd5b934080f13ad81278f79360cab3ce86c91f1b"
+    },
+    "609": {
+      "hash": "03d884e1dcfbee0cb0290559ef0bf5491bce1826e845a81a7d8870cab1cc09d7",
+      "question_hash": "4690c18833de77bb02314ac2d25f8149738aa70d38130ccaf944b0802703a669",
+      "answer_hash": "6940adf04a0c280a00e36230d877e8e2db2cb1cf1929d017df8a199236a47c35"
+    },
+    "610": {
+      "hash": "d83ef5c6a791ffee3078e1c766c9dc8f1367ff105f97bfaccca51e45476fc608",
+      "question_hash": "02ddf0bd265f5d83aca520ac19853fd618656873a2b25d847f39818846caf90e",
+      "answer_hash": "bc1774ae8ad295ef328d51eb2d4b87c476b032d9299236fae1893e7e36c6d536"
+    },
+    "611": {
+      "hash": "56bf83f0f22d36bd2cdc07a286ceac4471a322174207e6b88b7aa57f7091bc64",
+      "question_hash": "07217e7daba51f2732aa04738151b2ef05196565496d091ee5cb575a1a7b0441",
+      "answer_hash": "2f5c76c8ce2a598619dfb25381a52787cceae2a8bed2610fc8229b6fc64cc0f5"
+    },
+    "612": {
+      "hash": "5ab9463400e884125b8a433407a679dd827fd396e9cf8c669ca73f59b5fbf392",
+      "question_hash": "fecf6c57dec3913a2acd39783b04638e90aac78041d0f5fe7615ef7f917c7676",
+      "answer_hash": "9c3ca33371d4f70cc9955899792d3e8aeb127fbd3c648b5295ed93f293e9767f"
+    },
+    "613": {
+      "hash": "b32eaeb24647f8b5dbcc5098ffeb74436a7fe692e609728043fc5f6ac45f4ed1",
+      "question_hash": "889cf8b4a0bf837d9d5a0ba4355661fa74deedf5e815b7adfbaf92096b36df60",
+      "answer_hash": "9b289d984738d6bc31b67f142129726fc41558e853bcb927c4d219d5625a2b10"
+    },
+    "615": {
+      "hash": "169984c7f85121ef8f7622565f9c554339e3c351454b7cc1343986cb0e0b861b",
+      "question_hash": "fb345d0228c2b186e29222efe42f9b60c279e700f503974c488aadb63f94c9d6",
+      "answer_hash": "d78142c6e76440c2bf9c9038246dc9c619ad0e86f516b0a4f477ea74211f75ee"
+    },
+    "616": {
+      "hash": "6cb42348386f86b7e7b8f766b1bcadb6ef263fcfe27f29145affc98a23ccb183",
+      "question_hash": "03dd10cd4027125dcb7fadacd88884ebdd53fae64aad35b89fc02faf01b5b66c",
+      "answer_hash": "cd32abe863a72bb17767c423459562e04704eb438e7b5296cf37fd8a9589d3e6"
+    },
+    "617": {
+      "hash": "7c752c9ad26b114af1aefc3ab7ac57dd52f0e6c5d27270d5bf859c6ce368886e",
+      "question_hash": "63a98d30c03b4cdd3c83065ee5a9dd10f16d39524d068527081b5a5f0992419f",
+      "answer_hash": "ba4971503437cd1efc900dccbd18eb45dbf2fc0b515e3d564ec1849f8d62a87f"
+    },
+    "618": {
+      "hash": "03f725673a662493b2b63a880411e876a5fce5e4570529bb3e59da3b8dbc4d86",
+      "question_hash": "e60fdc7f7e638c86a628411939ad8227bf89ab9a8cad765d8e5c81c5373ae234",
+      "answer_hash": "a61a640e1a9d327b331d7959122586e9a1a562655af4fca8d0e76830bd77298b"
+    },
+    "619": {
+      "hash": "38fa09e65060d8d5c2eb6d459d93754cf54833a7b2f8b8fe35da574c6d01cc75",
+      "question_hash": "65bb07049f243f0a540692ae574cf33d81ca58c72e136019ad00ff9830ce2826",
+      "answer_hash": "b4759edd7a170e140c643b3c8288c49dba5bfc19c6bc56adaaa1c372789f5ba3"
+    },
+    "620": {
+      "hash": "535f9cdee2caa6c3441c00a6dd429cbf4adfd57abea29209a4398cc4bfe45474",
+      "question_hash": "78fb12b583c66986975270df98ceba03cf5a5443540947454ca0a8d3463655c1",
+      "answer_hash": "16eeddd51c44748f6f9071f3b50d7eecc30b5ac0ec72f9551d02932cda8cfc14"
+    },
+    "621": {
+      "hash": "c68b952294ccd2ca859ae10ff2af5bdcd2dcb26d6dd37b8e59444ec46e910471",
+      "question_hash": "6cb9d31ef3e8168363426e4d2afce3297b2f55cfbead5f26e8a9b1626d5c645e",
+      "answer_hash": "5e5dc5c5b2364fc91d7a88d40e669994c5b607f937b415c0573b7871f2eb50a6"
+    },
+    "622": {
+      "hash": "1953c6f8ee9732c4c950818dc6d0c167df8de89ca619fb113a8f4080cb1bf3cd",
+      "question_hash": "2732d8247ed6b215c12c03b9aedaa1d62b861d2576a10e7339c8f185872703e2",
+      "answer_hash": "99700e8514dd65f57ea6c4bc782d860ffb67cbe66a6edcb3928c15bc1fadf87f"
+    },
+    "623": {
+      "hash": "69f472ecaffa086411fc9b6aee77814aa39b4374d0a74101a0b24fce5d61c8a8",
+      "question_hash": "b3ed3fc270b374444ac8c70e06942e8dbadc9c43856e268cdb29d29c7b268fe2",
+      "answer_hash": "dd9f53907e660c5ad882fde8db31affa89e2fc6c222baba108f093f9a25175d0"
+    },
+    "624": {
+      "hash": "75f57500c245783ba8936ae2974b4dbf594ff098c6dc7fe2eaa907d15a066988",
+      "question_hash": "f8046fd256bc6bfcdff43ea640a5b524ba4c2d0ac9abcded73d2790699a35170",
+      "answer_hash": "7e442a451ca6befca7ad110120606d7a13ebdb58c25c2c221135880d259b36aa"
     }
   },
   "events": [
@@ -2649,6 +2739,418 @@
         [
           "a",
           "A lo largo de los años he leído este mismo tipo de planteamiento infinidad de veces. Antes de trabajar aquí, ya había visto a Ivrea dar las respuestas más sinceras posibles y, aun así, tener que leer comentarios de lectores afirmando, sin ningún fundamento, que mentimos. Hoy en día, en pleno 2026, con todas las herramientas que tenemos a nuestro alcance para consultar información, como las IA y demás, resulta cuanto menos llamativo que alguien venga a plantearte algo como lo que has escrito. Es decir, ¿cuánto tiempo te puede llevar preguntarle a una IA a qué ritmo se ha publicado la serie en Alemania y desde cuándo? Bastaría con dedicarle 1 minuto para comprobar lo absurda que es la acusación. Verías que la edición alemana comenzó a publicarse casi 10 años antes que la española y que, debido a los problemas de aprobación por parte de la autora, ha llegado a tener intervalos de entre 6 meses y 2 años entre tomo y tomo, exactamente igual que aquí. Lógicamente, si empezaron a publicarla casi 10 años antes, por lento que sea su ritmo y aunque se enfrenten a la misma situación, seguirán llevando ventaja. Esto lo hemos explicado infinidad de veces. Y, aun así, tenemos que seguir leyendo que mentimos o que no respondemos a las cuestiones que se nos plantean. El problema es que, al final, este tipo de actitudes y afirmaciones sin fundamento acaban perjudicando las ventas. Hoy en día nos encontramos no solo con que la serie es un quebradero de cabeza interminable para nosotros y para cualquier otro editor del mundo en lo que respecta a las aprobaciones, sino también con que sus ventas están por los suelos debido a la mala periodicidad y a los lectores que hablan mal de nosotros como editorial por el simple hecho de publicarla siguiendo las condiciones que la propia autora nos impone. Por lo que he hablado con la gente de derechos, creo que preferirían dejar de publicarla, pero desde la editorial japonesa han insistido mucho en que, por favor, sigamos adelante con ella como sea. Imagina que, durante todo este proceso, se pagan facturas de derechos por adelantado y que después, como si tu dinero no valiera absolutamente nada, te aprueban una portada para poder publicar el tomo años y años después de haber realizado el pago. No es una situación agradable, especialmente cuando la serie genera pérdidas por sus bajas ventas actuales y, además, acaba perjudicando nuestra imagen entre los lectores, como queda patente al leerte a ti y a tantas otras personas a las que he visto hacer comentarios similares. Y no, tu mensaje de «dádsela a otra editorial» no fue una «sugerencia» hecha de buen rollo. Si nos pides que seamos sinceros, aplícate también el cuento. -DANIEL"
+        ]
+      ]
+    },
+    {
+      "guid": "ivrea:606:87494f6bf02791de67f0493c6b1367c62fe448a1da3030a07956551f19e12824:2026-12-13T02:57:19.685625+00:00",
+      "id": "606",
+      "kind": "new",
+      "url": "https://www.editorialivrea.com/ESP/preguntas/comment-page-10/#comment-606",
+      "detected": "2026-12-13T02:57:19.685625+00:00",
+      "date": "2026-12-13T02:57:19.685625+00:00",
+      "author": "pako",
+      "published": "2026-12-07T23:35:56+00:00",
+      "segments": [
+        [
+          "q",
+          "Hola ivrea\n\nPues quiero más 3×3 eyes, las continuaciones. Son 4 y 8 tomos. No es demasiado. No sería justo hacerlo en un formato de menos páginas, bastantes formatos ha tenido ya, pero tal vez una edición 4×1 pueda servir. Un tomo de 850 páginas para la primera serie (tomo único) y 2 tomos de 875 para la segunda serie. Al precio que vosotros estiméis."
+        ],
+        [
+          "a",
+          "Entiendo tu entusiasmo, pero creo que te estás dejando llevar demasiado por el voluntarismo. Ten en cuenta que no siempre es posible conseguir que una editorial japonesa nos permita publicar una obra en un formato distinto al de su país de origen, por mucha voluntad que pongamos de nuestra parte. Por eso, especular sobre ediciones triples, cuádruples, óctuples, etc., no tiene demasiado sentido. Además, ni siquiera sería posible producir un tomo de 850 páginas con el papel que utilizamos. Sería prácticamente imposible de abrir. Tendríamos que recurrir a papeles más finos y, seguramente, acabaríamos recibiendo más quejas que reacciones positivas. Por otro lado, el trabajo de traducción y producción de una serie sería el mismo, si no mayor, ya que, si la edición la planteamos nosotros, habría que asumir un trabajo adicional de diseño y planificación que nos ahorraríamos publicando los tomos como en Japón. En cualquier caso, el problema de 3×3 Eyes no es que sus spin-offs sean demasiado largos, sino que la serie principal no ha vendido ni remotamente lo suficiente como para que nos podamos plantear publicar sus obras complementarias. Ha dado pérdidas significativas a la editorial. Sí, tiene una base de seguidores muy fieles y muy reivindicativos, pero no ha conseguido llegar a un público más amplio ni despertar el suficiente interés entre los lectores en general como para alcanzar unas ventas que permitan sostener la publicación de títulos complementarios. Al menos, no por ahora. Veremos qué sucede en el futuro. No estamos completamente cerrados a nada."
+        ],
+        [
+          "q",
+          "Además me gustaría que rescatarais alguna serie que otras editoriales no nos trajeron completa como podría ser Eat-man (debido a su nuevo anime) con una edición de 10 tomos dobles existente en japón pero si buscáis algo inédito podría ser «What’s Michael!?» un manga clásico de humor protagonizado por gatos, de tan solo 8 tomos ya editado en italia y América como mínimo, es de Makoto Kobayashi. Ese manga sí es una ANIMALADA también.\n\nY llevo tiempo esperando la publicación de Drakuun, un manga que tardó como 20 años en finalizar Johjy manabe y tan solo consta de 5 tomos. A ver si podéis traer alguna obra inédita de Buichi Terasawa como puede ser Space Agent Cobra de shueisha. Y también hay una obra llamada Project Arms de 22 tomos de shogakukan que llevo años esperando que se edite pues es de muchas peleas y hostias.\n\nSeguramente me diréis que Yuzo Takada no ha triunfado lo suficiente. Booking Life es un manga de 2 tomos DRAMA médico con acción relacionado con los trasplantes de órganos. Una faceta muy desconocida del autor y una temática muy interesante y siempre de actualidad. Es inédita. Podría ser tomo único. Tal vez pueda subir la popularidad de 3×3 eyes y blue seed.\n\nSiempre he pensado que uno de los mejores seinens que leí hace muchos años parcialmente cuando la etapa comic book es Gamma el hombre de hierro (Tetsujin Gamma). Han pasado más de 30 años desde su publicación pero debería volver en tomos, es de Kodansha."
+        ],
+        [
+          "a",
+          "Gracias por las sugerencias."
+        ],
+        [
+          "q",
+          "Y me gustaría continuar Moonlight Mile algún día."
+        ],
+        [
+          "a",
+          "Aprovecho para recordar la situación de esta serie por si la información le resulta útil a alguien que lea esto: de momento, no es viable publicar nada nuevo de Moonlight Mile. Para empezar, lo que está saliendo en digital ni siquiera pertenece a Shogakukan, la editorial japonesa que publicó la serie originalmente, por lo que los derechos plantean un problema ya que ahora son de una empresa minúscula sin departamento de derechos internacionales. Por otro lado, después de tantos años de parón en Japón, sin perspectivas reales de que la obra vaya a tener un final algún día o siquiera una publicación regular, y teniendo en cuenta el cambio radical de estilo gráfico hacia un dibujo extremadamente simplificado en esta continuación digital, resulta muy improbable que despertase el interés de algo más que unos pocos lectores en España. Si algún día la serie llega a su fin y cuenta con una edición física japonesa cuyos derechos podamos adquirir, buscaremos la manera de traerla. A día de hoy, sencillamente, no es algo que podamos valorar."
+        ],
+        [
+          "q",
+          "¡Estaremos atentos al 23 por si caen clásicos también!"
+        ],
+        [
+          "a",
+          "Sí, entre los próximos anuncios habrá algún clásico.. -DANIEL"
+        ]
+      ]
+    },
+    {
+      "guid": "ivrea:607:4e97f7d2d2b267823680302150fd493e8b2ac9ccc833a5ddc1d52eeb26b5d4f0:2026-12-13T02:57:19.685625+00:00",
+      "id": "607",
+      "kind": "new",
+      "url": "https://www.editorialivrea.com/ESP/preguntas/comment-page-10/#comment-607",
+      "detected": "2026-12-13T02:57:19.685625+00:00",
+      "date": "2026-12-13T02:57:19.685625+00:00",
+      "author": "Álvaro",
+      "published": "2026-12-08T15:43:40+00:00",
+      "segments": [
+        [
+          "q",
+          "Hola, me gustaría saber si os habéis planteado publicar el manga Houseki no Kuni, una obra que ya estuvo en España pero se quedó incompleta, y que tiene fama por su gran calidad. Muchas gracias por su trabajo, sois la mejor editorial de este país"
+        ],
+        [
+          "a",
+          "No se llegó a valorar cuando ECC quebró, no. Aun así, tampoco es imposible que algún día nos planteemos esa posibilidad. Gracias por la sugerencia. -DANIEL"
+        ]
+      ]
+    },
+    {
+      "guid": "ivrea:608:d121e5f9a6672c2e28fbaa72210701ca5b7cb7d2ee173db5345078173bf0314c:2026-12-13T02:57:19.685625+00:00",
+      "id": "608",
+      "kind": "new",
+      "url": "https://www.editorialivrea.com/ESP/preguntas/comment-page-10/#comment-608",
+      "detected": "2026-12-13T02:57:19.685625+00:00",
+      "date": "2026-12-13T02:57:19.685625+00:00",
+      "author": "Héctor Ferrer",
+      "published": "2026-12-08T16:16:53+00:00",
+      "segments": [
+        [
+          "q",
+          "Hola buenas tardes,\n\nAhora que ha terminado el salón del manga de BCN espero que os haya ido bien y que hayáis recibido feedback presencialmente que suele ser el mejor. Por desgracia no he podido ir este año. ¿Existe alguna posibilidad que los shikishis que habéis dado por sorteo en el stand se puedan conseguir de otra forma para los que no pudimos ir? También he visto por twitter que había más para elegir de los que oficialmente anunciasteis por redes, cosa que me sorprende."
+        ],
+        [
+          "a",
+          "En el stand de Ivrea en Manga Barcelona, efectivamente, con las compras se estaban repartiendo más marcapáginas de los que habíamos previsto inicialmente, así como muestras de los primeros capítulos de algunas series, como Psyren, Return of the Blossoming Blade, Classroom of the Elite y Las Gals No Soportan a los Otakus.\nTodo este material estará disponible próximamente también en librerías especializadas de toda España y en nuestra tienda online. Sin embargo, los shikishis exclusivos no estarán disponibles, ya que eran premios especiales que se podían conseguir al azar haciendo girar la tómbola con cada compra."
+        ],
+        [
+          "q",
+          "ya de cara a vuestra presentación, tengo bastantes ganas. ¿Os habéis fijado en los bingos que la gente sube a redes? ¿Hay alguna o algunas obras que hayáis visto en los bingos de forma repetitiva que vayáis a anunciar (sin hacer spoiler claro)? En lo personal no he tenido mucha suerte con mi bingo personal y espero que lo podáis maquillar, este año, ha sido un poco ploff.\n\nUn saludo,\n\nHéctor"
+        ],
+        [
+          "a",
+          "¿Cuáles serían esos bingos? Lo que sentimos es que cada grupo de amigos tiene su propio micromundo y que hay muy poca coincidencia entre los gustos de unos y otros. Por eso hoy en día resulta tan difícil contentar al público en general con los anuncios de nuevas licencias. En cualquier caso, tenemos bastante confianza en que el directo del día 23 va a alegrar a mucha gente. ¡Vamos a anunciar 20 títulos y habrá para todos los gustos! Además, algunos de ellos llevan bastante tiempo entre los más pedidos del último año. Si alguno de vosotros que lee esto necesita el link del stream que será el 23 de Diciembre a las 21h es este: https://www.youtube.com/IvreaEspaña -DANIEL"
+        ]
+      ]
+    },
+    {
+      "guid": "ivrea:609:03d884e1dcfbee0cb0290559ef0bf5491bce1826e845a81a7d8870cab1cc09d7:2026-12-13T02:57:19.685625+00:00",
+      "id": "609",
+      "kind": "new",
+      "url": "https://www.editorialivrea.com/ESP/preguntas/comment-page-10/#comment-609",
+      "detected": "2026-12-13T02:57:19.685625+00:00",
+      "date": "2026-12-13T02:57:19.685625+00:00",
+      "author": "Txintxu",
+      "published": "2026-12-08T22:03:07+00:00",
+      "segments": [
+        [
+          "q",
+          "Buenas, entiendo que «Spacewalking with you» y «Shimazaki en la tierra pacífica» no os están funcionando muy bien y es por eso que ya vamos mas de un año sin recibir un tomo nuevo de ambas obras, pero ¿tenéis mas o menos alguna previsión de cuando vais a reanudar su publicación?\n\nSaludos!"
+        ],
+        [
+          "a",
+          "Son situaciones diferentes en cada caso. De Spacewalking with You apenas salen dos tomos al año en Japón. Publicaremos nuevos tomos durante el primer semestre de 2027 y pronto volveremos a estar al día. Además, se rumorea que tendrá un anime, lo que seguramente impulsará las ventas y facilitará las cosas. En cuanto a Shimazaki, ha registrado las peores ventas que hemos tenido con un manga en muchísimos años. Estamos valorando cómo afrontar su continuación. Lo más probable es que esperemos a que finalice en Japón para poder promocionarlo como una serie completa y así apostar por unas ventas que minimicen las pérdidas para la editorial. -DANIEL"
+        ]
+      ]
+    },
+    {
+      "guid": "ivrea:610:d83ef5c6a791ffee3078e1c766c9dc8f1367ff105f97bfaccca51e45476fc608:2026-12-13T02:57:19.685625+00:00",
+      "id": "610",
+      "kind": "new",
+      "url": "https://www.editorialivrea.com/ESP/preguntas/comment-page-10/#comment-610",
+      "detected": "2026-12-13T02:57:19.685625+00:00",
+      "date": "2026-12-13T02:57:19.685625+00:00",
+      "author": "manu",
+      "published": "2026-12-09T03:03:51+00:00",
+      "segments": [
+        [
+          "q",
+          "hola era para preguntar cuando sacan los ultimos 2 tomos de espero q seas feliz zorra masomenos que tengo muchas ganas de comprar la serie completa"
+        ],
+        [
+          "a",
+          "La idea es que los últimos 2 tomos finales puedan salir a finales del invierno o principios del otoño. -DANIEL"
+        ]
+      ]
+    },
+    {
+      "guid": "ivrea:611:56bf83f0f22d36bd2cdc07a286ceac4471a322174207e6b88b7aa57f7091bc64:2026-12-13T02:57:19.685625+00:00",
+      "id": "611",
+      "kind": "new",
+      "url": "https://www.editorialivrea.com/ESP/preguntas/comment-page-10/#comment-611",
+      "detected": "2026-12-13T02:57:19.685625+00:00",
+      "date": "2026-12-13T02:57:19.685625+00:00",
+      "author": "RAUL PEREZ",
+      "published": "2026-12-09T08:58:36+00:00",
+      "segments": [
+        [
+          "q",
+          "¡Hola, equipo de Ivrea! Quería felicitaros por el gran Salón del Manga que habéis hecho. Tanto mis amigos como yo tuvimos una experiencia genial en vuestro stand; fue un detallazo que regalarais shikishis y me encantó vuestro stock. ¡Espero que fueran muy bien las ventas!\n\nComo coleccionista de muchas de vuestras series (Slam Dunk, GTO, Kingdom o Baki), aprovecho para dejaros una petición: ojalá pudierais rescatar en España Crows (de Hiroshi Takahashi) en edición Kanzenban, y traer también la primera parte de Kaiji (de Nobuyuki Fukumoto). ¡Encajarían brutal en vuestro catálogo!\n\nUn saludo"
+        ],
+        [
+          "a",
+          "Con la saturación que hay en el mercado y la cantidad de editoriales y tiendas que tenían stand, no nos lo esperábamos, pero al final ha terminado convirtiéndose en la segunda feria con mayor volumen de ventas de nuestra historia. ¡Ha ido muy bien! Creo que ayudó bastante el hecho de ofrecer una atención personalizada, en la que los clientes podían preguntar directamente cualquier cosa al personal que les atendía. Además, al contar con más de 10 personas atendiendo simultáneamente, no había que esperar para preguntar o comprar. Los regalos y sorteos también parece que contribuyeron al éxito. Todo una sorpresa. Gracias por el comentario y por las sugerencias. -DANIEL"
+        ]
+      ]
+    },
+    {
+      "guid": "ivrea:612:5ab9463400e884125b8a433407a679dd827fd396e9cf8c669ca73f59b5fbf392:2026-12-13T02:57:19.685625+00:00",
+      "id": "612",
+      "kind": "new",
+      "url": "https://www.editorialivrea.com/ESP/preguntas/comment-page-10/#comment-612",
+      "detected": "2026-12-13T02:57:19.685625+00:00",
+      "date": "2026-12-13T02:57:19.685625+00:00",
+      "author": "Kepa",
+      "published": "2026-12-09T16:37:48+00:00",
+      "segments": [
+        [
+          "q",
+          "Muy buenas!\n\nHace cinco años escribía por vuestro antigua página de preguntas y respuestas dándoos las gracias por traernos Kingdom, decidí meterme a la serie porque el anime me encantó y me dijisteis que alucinaría con el manga. Qué ciertas fueron esas palabras, tengo el tomo 42 recién leído y estoy disfrutando cada tomo nuevo más que el anterior. Todavía no me atrevo a decir que sea mi manga favorito, pues falta muchísimo para que termine, pero sin duda es la que más prioridad tiene en mi colección y la que más estoy disfrutando.\n\nDe vez en cuando me paso por aquí solo para preguntar como le va en ventas y aquí estoy una vez más. Sigue siendo una obra que siga vendiendo bien pero sin ser una locura? A medida que la publicación en España se va prolongando va perdiendo fuelle o se mantiene? Entiendo que con 42 tomos publicados y abierta (81 tomazos en Japón) cada vez pese más a nuevos lectores para entrar en ella, se nota eso en la venta de los primeros volúmenes también?\n\nHan pasado cinco años desde el inicio de la publicación en España pero no tengo la sensación de que se vaya asentando como un manga de peso, un manga de esos que está en boca de mucha gente y está cogiendo fuerza. Me da pena porque es una pedazo de obra. Desde la ignorancia, no se si alguna vez os habéis planteado o siquiera es viable alguna campaña de marketing o algo para darle más bombo a la serie. El boca a boca también ayuda por supuesto, yo apenas tengo gente cercana que le interese el mundillo del manga, pero si veo la mínima oportunidad, ahí que la recomiendo.\n\nDaros las gracias una vez más por traernos Kingdom y por tomaros el tiempo de leer mi mensaje. Ah y con muchas ganas de ver el directo del día 23! Ojalá que tenga una buena recepción las licencias que vayáis a sacar.\n\nUn saludo"
+        ],
+        [
+          "a",
+          "Kingdom no es un superventas, pero tiene un público fiel y constante que permite mantener su publicación sin problemas. ¡Y no es poco! Fijaos que ya hemos publicado 42 tomos en solo 5 años, que se dice pronto. No todas las series pueden presumir de llevar semejante ritmo de publicación sin contratiempos. ¡Así que toca seguir recomendándola siempre que tengamos ocasión! Si alguno de vosotros que lee esto necesita el link del stream de anuncios de nuevas series que será el 23 de Diciembre a las 21h es este: https://www.youtube.com/IvreaEspaña Saludos! -DANIEL"
+        ]
+      ]
+    },
+    {
+      "guid": "ivrea:613:b32eaeb24647f8b5dbcc5098ffeb74436a7fe692e609728043fc5f6ac45f4ed1:2026-12-13T02:57:19.685625+00:00",
+      "id": "613",
+      "kind": "new",
+      "url": "https://www.editorialivrea.com/ESP/preguntas/comment-page-10/#comment-613",
+      "detected": "2026-12-13T02:57:19.685625+00:00",
+      "date": "2026-12-13T02:57:19.685625+00:00",
+      "author": "rafadr03",
+      "published": "2026-12-09T18:30:12+00:00",
+      "segments": [
+        [
+          "q",
+          "Hola, buenas tardes.\n\nAgradeceros por haber reimpreso los tomos de To Love Ru y To Love Ru Darkness, tengo una duda, en la comiquería aparece el tomo 17 de To Love Ru Darkness sin stock , ¿se trata de un error de la página? ¿Se os olvidó reimprimirlo?\nSea lo que sea, ¿tenéis pensado reimprimirlo?"
+        ],
+        [
+          "a",
+          "El tomo no está agotado. Simplemente, el almacén de nuestra tienda online no tiene unidades disponibles en este momento. Se han quedado sin stock y están pendientes de recibir nuevas unidades desde el almacén central (están a unos 40km uno del otro…) para poder volver a ponerlo a la venta . En principio, esto debería solucionarse a lo largo de la próxima semana. Mientras tanto, podéis comprarlo sin ningún problema en cualquier librería."
+        ],
+        [
+          "q",
+          "Otra pregunta que tengo es si el directo de anuncio de nuevas licencias del día 23 se podrá ver en diferido (debido a la hora de emisión no podré verlo en directo)."
+        ],
+        [
+          "a",
+          "Sí, va a quedar disponible en el canal para ver en diferido aquí: https://www.youtube.com/IvreaEspaña"
+        ],
+        [
+          "q",
+          "Quiero aprovechar este espacio para sugerir algunas series:\n– Seitokai Nimo ana wa aru! (Even the Student Council Has Its Holes!)\n– Fūfu Ijō Koibito Miman (More Than a Married Couple, But Not Lovers)\n– Asobi Asobase\n– Yani Neko (Chainsmoker Cat)\n– El tomo único de To Love Ru Parade que salió en Octubre en Japón.\n– Makeine: Too Many Losing Heroines\n\nSaludos a todo el equipo de Ivrea."
+        ],
+        [
+          "a",
+          "Gracias por las sugerencias. -DANIEL"
+        ]
+      ]
+    },
+    {
+      "guid": "ivrea:615:169984c7f85121ef8f7622565f9c554339e3c351454b7cc1343986cb0e0b861b:2026-12-13T02:57:19.685625+00:00",
+      "id": "615",
+      "kind": "new",
+      "url": "https://www.editorialivrea.com/ESP/preguntas/comment-page-10/#comment-615",
+      "detected": "2026-12-13T02:57:19.685625+00:00",
+      "date": "2026-12-13T02:57:19.685625+00:00",
+      "author": "pinasagitario02",
+      "published": "2026-12-09T21:28:17+00:00",
+      "segments": [
+        [
+          "q",
+          "Buenas, quería saber si tienen la intención de publicar en manwha tambien 100 man inochi man, grancest senki y Yamada-kun to 7-nin no Majo (TV)\nmolan mucho y es una pena que dejen el anime sin poder tener al menos los libros, en cuanto a grancest senki y yamada tremenda pena que estén en inglés con lo bien que acaban en el anime grancest senki y la otra dicen que continua y acaba bien el manga, otra cosa sabéis si publicaran no tardando mucho el tomo 11 de kanojo mo kanojo, ya tengo los tomos del 01 al 10 en español. Gracias y hasta pronto."
+        ],
+        [
+          "a",
+          "Los tomos 11 y 12 de Girlfriend and Girlfriend está programados para finales de enero, como se indica en el calendario de nuestra web (https://www.editorialivrea.com/ESP/proximas/). Luego continuaremos pubicamos la serie de forma periódica hasta completarla. Gracias por las sugerencias. -DANIEL"
+        ]
+      ]
+    },
+    {
+      "guid": "ivrea:616:6cb42348386f86b7e7b8f766b1bcadb6ef263fcfe27f29145affc98a23ccb183:2026-12-13T02:57:19.685625+00:00",
+      "id": "616",
+      "kind": "new",
+      "url": "https://www.editorialivrea.com/ESP/preguntas/comment-page-10/#comment-616",
+      "detected": "2026-12-13T02:57:19.685625+00:00",
+      "date": "2026-12-13T02:57:19.685625+00:00",
+      "author": "Moises peralta",
+      "published": "2026-12-10T03:40:06+00:00",
+      "segments": [
+        [
+          "q",
+          "Holaaa ivrea, era para decirles que la calidad en los tomos de one punch man es de admirar, es un manga pequeño tankoboun pero esta muy bien encuadernado y hecho, felicidades"
+        ],
+        [
+          "a",
+          "Muchas gracias por el comentario positivo! Nos hace muy bien leer mensajes así. -DANIEL"
+        ]
+      ]
+    },
+    {
+      "guid": "ivrea:617:7c752c9ad26b114af1aefc3ab7ac57dd52f0e6c5d27270d5bf859c6ce368886e:2026-12-13T02:57:19.685625+00:00",
+      "id": "617",
+      "kind": "new",
+      "url": "https://www.editorialivrea.com/ESP/preguntas/comment-page-10/#comment-617",
+      "detected": "2026-12-13T02:57:19.685625+00:00",
+      "date": "2026-12-13T02:57:19.685625+00:00",
+      "author": "Marco",
+      "published": "2026-12-10T04:45:15+00:00",
+      "segments": [
+        [
+          "q",
+          "Hola ivrea, sugiero «Itoko no Onee-chan ni Amaechau?». Básicamente es un romance entre primos, la serie sigue abierta en Japón y poco más que decir de la trama. Gracias de antemano y ya que estamos¿Que tal se encuentra?"
+        ],
+        [
+          "a",
+          "Agotados después de la feria, pero bien. Gracias por preguntar y por la sugerencia. -DANIEL"
+        ]
+      ]
+    },
+    {
+      "guid": "ivrea:618:03f725673a662493b2b63a880411e876a5fce5e4570529bb3e59da3b8dbc4d86:2026-12-13T02:57:19.685625+00:00",
+      "id": "618",
+      "kind": "new",
+      "url": "https://www.editorialivrea.com/ESP/preguntas/comment-page-10/#comment-618",
+      "detected": "2026-12-13T02:57:19.685625+00:00",
+      "date": "2026-12-13T02:57:19.685625+00:00",
+      "author": "Alex",
+      "published": "2026-12-10T15:11:56+00:00",
+      "segments": [
+        [
+          "q",
+          "Hola Ivrea, solo una pregunta rápida.\nDarwin’s Game terminó en japón con 30 tomos. ¿Hay planes para retomarla en 2027?\n¡Saludos!"
+        ],
+        [
+          "a",
+          "Esperemos que así sea. la intención está. -DANIEL"
+        ]
+      ]
+    },
+    {
+      "guid": "ivrea:619:38fa09e65060d8d5c2eb6d459d93754cf54833a7b2f8b8fe35da574c6d01cc75:2026-12-13T02:57:19.685625+00:00",
+      "id": "619",
+      "kind": "new",
+      "url": "https://www.editorialivrea.com/ESP/preguntas/comment-page-10/#comment-619",
+      "detected": "2026-12-13T02:57:19.685625+00:00",
+      "date": "2026-12-13T02:57:19.685625+00:00",
+      "author": "Alan",
+      "published": "2026-12-11T10:41:15+00:00",
+      "segments": [
+        [
+          "q",
+          "Me compré instantaneo el primer tomo de la novela de classroom of the elite, vais a seguir sacando las novelas? Si es así, cuando más o menos saldría el segundo tomo? Gracias 🙏"
+        ],
+        [
+          "a",
+          "Sí, por supuesto, si nuestra edición del primer año consta de 7 tomos dobles que se publicarán de forma trimestral tal como se especifica en nuestra web. El segundo libro debería poder salir en el transcurso del invierno, muy probablemente en Febrero. Saludos. -DANIEL"
+        ]
+      ]
+    },
+    {
+      "guid": "ivrea:620:535f9cdee2caa6c3441c00a6dd429cbf4adfd57abea29209a4398cc4bfe45474:2026-12-13T02:57:19.685625+00:00",
+      "id": "620",
+      "kind": "new",
+      "url": "https://www.editorialivrea.com/ESP/preguntas/comment-page-10/#comment-620",
+      "detected": "2026-12-13T02:57:19.685625+00:00",
+      "date": "2026-12-13T02:57:19.685625+00:00",
+      "author": "Cristina",
+      "published": "2026-12-11T18:42:35+00:00",
+      "segments": [
+        [
+          "q",
+          "Buenas tardes.\nFelicidades por las licencias y ediciones de los mangas Psyren y Los diarios de la boticaria: Maomao resolviendo misterios imperiales.\nMe gustaría saber si en esta fiebre de las editoriales por recuperar series antiguas que no llegaron a terminarse, podríais estudiar el shonen Kekkaishi y publicar la edición kanzenban que es preciosa. Era un shonen excelente y lamentablemente no vimos más alla del tomo 15.\nSaludos"
+        ],
+        [
+          "a",
+          "¡Muchas gracias por los elogios! Respecto a Psyren, el hecho de que haya tenido un anime recientemente es precisamente lo que nos ha llevado a apostar por ella. En cambio, Kekkaishi tuvo unas ventas catastróficas cuando se publicó hace unos 20 años, y nada nos hace pensar que hoy en día pudieran ser mejores. Más bien, todo apunta a que podrían ser incluso peores. Lo sentimos. Un saludo. -DANIEL"
+        ]
+      ]
+    },
+    {
+      "guid": "ivrea:621:c68b952294ccd2ca859ae10ff2af5bdcd2dcb26d6dd37b8e59444ec46e910471:2026-12-13T02:57:19.685625+00:00",
+      "id": "621",
+      "kind": "new",
+      "url": "https://www.editorialivrea.com/ESP/preguntas/comment-page-10/#comment-621",
+      "detected": "2026-12-13T02:57:19.685625+00:00",
+      "date": "2026-12-13T02:57:19.685625+00:00",
+      "author": "manu",
+      "published": "2026-12-11T21:56:27+00:00",
+      "segments": [
+        [
+          "q",
+          "holaa queria preguntar vi que van a reeditar to love ru darkness y es mi oportunidad perfecta para comprarla pero por temas economicos no creo que pueda si no hasta enero creen que todos los tomos sigan disponibles para ese entonces o mejor saco un prestamo con el banco y los aseguro ahora jaja gracias por sus ediciones"
+        ],
+        [
+          "a",
+          "Sí, no creo que vayas a tener ningún tipo de problema. En todo caso, si algún tomo se llegase a agotar, el mismo sería reimpreso en un futuro no muy lejano. -DANIEL"
+        ]
+      ]
+    },
+    {
+      "guid": "ivrea:622:1953c6f8ee9732c4c950818dc6d0c167df8de89ca619fb113a8f4080cb1bf3cd:2026-12-13T02:57:19.685625+00:00",
+      "id": "622",
+      "kind": "new",
+      "url": "https://www.editorialivrea.com/ESP/preguntas/comment-page-10/#comment-622",
+      "detected": "2026-12-13T02:57:19.685625+00:00",
+      "date": "2026-12-13T02:57:19.685625+00:00",
+      "author": "Rin",
+      "published": "2026-12-11T22:53:17+00:00",
+      "segments": [
+        [
+          "q",
+          "¡Hola buenas tardes! ¿Tienen noticias del Tomo 26 del manga Toilet-Bound Hanako-kun?"
+        ],
+        [
+          "a",
+          "El tomo 26 de Hanako-kun, el Fantasma del Lavabo salió a la venta en Japón hace menos de 15 días. Hay que tener en cuenta que las negociaciones para conseguir los derechos de publicación no comienzan hasta que el libro ya está a la venta en Japón. A eso hay que añadirle los plazos de traducción, rotulación e impresión. Lo habitual es que, desde su lanzamiento en Japón, podamos publicar nuestra edición en España entre 3 y 4 meses después. De hecho, solemos ser una de las primeras editoriales extranjeras en publicar los nuevos tomos tras su salida en Japón. En cuanto tengamos confirmada la fecha de publicación, la anunciaremos, como siempre, en el calendario de nuestra web (https://www.editorialivrea.com/ESP/proximas/) . Saludos! -DANIEL"
+        ],
+        [
+          "q",
+          ")"
+        ]
+      ]
+    },
+    {
+      "guid": "ivrea:623:69f472ecaffa086411fc9b6aee77814aa39b4374d0a74101a0b24fce5d61c8a8:2026-12-13T02:57:19.685625+00:00",
+      "id": "623",
+      "kind": "new",
+      "url": "https://www.editorialivrea.com/ESP/preguntas/comment-page-10/#comment-623",
+      "detected": "2026-12-13T02:57:19.685625+00:00",
+      "date": "2026-12-13T02:57:19.685625+00:00",
+      "author": "Oliver",
+      "published": "2026-12-11T23:28:19+00:00",
+      "segments": [
+        [
+          "q",
+          "Hola buenas, os quería hacer la propuesta de traer las novelas ligeras de High School DxD a vuestro catalogo ya que recientemente volví a leerme el manga (y de paso verme el anime) pero siento que no es suficiente y prefiero consumir el material original para estar satisfecho. Es solo una sugerencia y agradecería que la tuvierais en cuenta, aparte este 23/12/2026 tenéis más de 20 licencias por anunciar (según publicasteis en instagram) y aunque estuviese hablando de High school porque es una franquicia que ya teneis, comprendo que el proceso para pedir que lo traigáis y todas las negociaciones es complejo y lleva tiempo. Habrían otros mangas que me gustaría que licenciarais pero sería un empezar y no parar, aparte elijo creer y tener expectativas en lo que traigais en esa entrevista. Y creo que eso sería todo lo que me gustaría añadir, muchas gracias por leer hasta aquí Admin."
+        ],
+        [
+          "a",
+          "Gracias a ti por la sugerencia. De todos modos, me veo en la obligación de decir que esas novelas no forman parte de los anuncios del stream del día 23 ni tienen muchas posibilidades de publicarse en el futuro. Su momento de mayor popularidad quedó atrás hace casi 10 años y, a día de hoy, están bastante olvidadas. Sinceramente, sería muy difícil que una edición de esas novelas alcanzase las ventas necesarias para no generar pérdidas. -DANIEL"
+        ]
+      ]
+    },
+    {
+      "guid": "ivrea:624:75f57500c245783ba8936ae2974b4dbf594ff098c6dc7fe2eaa907d15a066988:2026-12-13T02:57:19.685625+00:00",
+      "id": "624",
+      "kind": "new",
+      "url": "https://www.editorialivrea.com/ESP/preguntas/comment-page-10/#comment-624",
+      "detected": "2026-12-13T02:57:19.685625+00:00",
+      "date": "2026-12-13T02:57:19.685625+00:00",
+      "author": "Javier",
+      "published": "2026-12-12T17:39:56+00:00",
+      "segments": [
+        [
+          "q",
+          "Hola, veo que cada vez mas kingdom esta saliendo con cadencia bimestral. Se que si no recuerdo mal se dijo que variaba entre menual y bimestral, pero últimamente no se ve mensual. Podriamos ir haciendonos a la idea de que a partir de ahora pase a ser por así decirlo bimestral? En cuanto a la serie se puede ya saber si le esta yendo medianamente bien? Aunque se que no todo lo que podria por su potencial, esperemos remonte aun mas"
+        ],
+        [
+          "a",
+          "En el mundo actual, hablar de periodicidades fijas suena a algo demasiado rígido, anacrónico y poco práctico. Basta con echar un vistazo a cómo publicamos hoy en día: en ocasiones llegan a salir hasta tres tomos de una misma serie a la vez, cuando es necesario. Además, las fechas de publicación dependen muchas veces del ritmo de trabajo de traductores, rotulistas, de la recepción de materiales, etc., factores que también pueden verse afectados por imprevistos. Por eso, resulta más útil plantear los planes de publicación de otra manera. En este sentido, puedo decirte que el plan con el que está trabajando la editorial es publicar unos 8 o 9 tomos en 2027 y mantener unas cifras similares durante los años siguientes, hasta alcanzar la edición japonesa. Los tomos irán saliendo a medida que estén listos, sin seguir una periodicidad exacta como se hacía en otras épocas, cuando las publicaciones se organizaban siguiendo modelos similares a los de las revistas. Hoy en día, las revistas prácticamente han desaparecido y tanto las series de libros como las de televisión han adoptado modelos de publicación híbridos. Puede haber temporadas en las que se lancen muchos tomos de golpe, tandas de varios lanzamientos o se mantenga la clásica periodicidad regular. También se pueden alternar todos estos modelos. Ya no hay un esquema fijo. Así es el mundo actual, entre otras cosas porque los hábitos de compra del público también han cambiado. De hecho, hoy en día, aproximadamente el 80 % de las ventas mensuales de una librería especializada no corresponde a novedades, sino a tomos publicados en meses o años anteriores. En cuanto a las ventas, Kingdom no es, evidentemente, un superventas en España (ni mucho menos), pero cuenta con un público fiel y constante que permite mantener su publicación sin problemas. ¡Y no es poco! Ten en cuenta que ya hemos publicado 42 tomos en apenas cinco años, que se dice pronto. No todas las series pueden presumir de llevar semejante ritmo de publicación sin contratiempos. ¡Así que toca seguir recomendándola siempre que tengamos ocasión para que siga teniendo el recorrido que merece! -DANIEL"
         ]
       ]
     }
