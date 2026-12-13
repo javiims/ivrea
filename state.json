@@ -876,9 +876,9 @@
       "answer_hash": "bc1774ae8ad295ef328d51eb2d4b87c476b032d9299236fae1893e7e36c6d536"
     },
     "611": {
-      "hash": "56bf83f0f22d36bd2cdc07a286ceac4471a322174207e6b88b7aa57f7091bc64",
+      "hash": "d712bd335eb236aad41b10d7c032354607f5620a0b12a3d17b791f3777b5cade",
       "question_hash": "07217e7daba51f2732aa04738151b2ef05196565496d091ee5cb575a1a7b0441",
-      "answer_hash": "2f5c76c8ce2a598619dfb25381a52787cceae2a8bed2610fc8229b6fc64cc0f5"
+      "answer_hash": "05c0cb263426448bf704a31b63d41491e2e402bad2907e44d006911690c9f758"
     },
     "612": {
       "hash": "5ab9463400e884125b8a433407a679dd827fd396e9cf8c669ca73f59b5fbf392",
@@ -939,6 +939,11 @@
       "hash": "75f57500c245783ba8936ae2974b4dbf594ff098c6dc7fe2eaa907d15a066988",
       "question_hash": "f8046fd256bc6bfcdff43ea640a5b524ba4c2d0ac9abcded73d2790699a35170",
       "answer_hash": "7e442a451ca6befca7ad110120606d7a13ebdb58c25c2c221135880d259b36aa"
+    },
+    "625": {
+      "hash": "c5a87e5e154a823385fbfd6fcbf395fc8c1f5456dff7bf8cb796737764395256",
+      "question_hash": "9b6839fabb71a57394cc1bbcf74f80abe3b2667995757bc6a741ba9994b132c3",
+      "answer_hash": "20273da4c44d8680f5dfcd15e36323960e23b8ae827e17690b57d185671426f6"
     }
   },
   "events": [
@@ -3153,9 +3158,49 @@
           "En el mundo actual, hablar de periodicidades fijas suena a algo demasiado rígido, anacrónico y poco práctico. Basta con echar un vistazo a cómo publicamos hoy en día: en ocasiones llegan a salir hasta tres tomos de una misma serie a la vez, cuando es necesario. Además, las fechas de publicación dependen muchas veces del ritmo de trabajo de traductores, rotulistas, de la recepción de materiales, etc., factores que también pueden verse afectados por imprevistos. Por eso, resulta más útil plantear los planes de publicación de otra manera. En este sentido, puedo decirte que el plan con el que está trabajando la editorial es publicar unos 8 o 9 tomos en 2027 y mantener unas cifras similares durante los años siguientes, hasta alcanzar la edición japonesa. Los tomos irán saliendo a medida que estén listos, sin seguir una periodicidad exacta como se hacía en otras épocas, cuando las publicaciones se organizaban siguiendo modelos similares a los de las revistas. Hoy en día, las revistas prácticamente han desaparecido y tanto las series de libros como las de televisión han adoptado modelos de publicación híbridos. Puede haber temporadas en las que se lancen muchos tomos de golpe, tandas de varios lanzamientos o se mantenga la clásica periodicidad regular. También se pueden alternar todos estos modelos. Ya no hay un esquema fijo. Así es el mundo actual, entre otras cosas porque los hábitos de compra del público también han cambiado. De hecho, hoy en día, aproximadamente el 80 % de las ventas mensuales de una librería especializada no corresponde a novedades, sino a tomos publicados en meses o años anteriores. En cuanto a las ventas, Kingdom no es, evidentemente, un superventas en España (ni mucho menos), pero cuenta con un público fiel y constante que permite mantener su publicación sin problemas. ¡Y no es poco! Ten en cuenta que ya hemos publicado 42 tomos en apenas cinco años, que se dice pronto. No todas las series pueden presumir de llevar semejante ritmo de publicación sin contratiempos. ¡Así que toca seguir recomendándola siempre que tengamos ocasión para que siga teniendo el recorrido que merece! -DANIEL"
         ]
       ]
+    },
+    {
+      "guid": "ivrea:611:d712bd335eb236aad41b10d7c032354607f5620a0b12a3d17b791f3777b5cade:2026-12-13T17:48:26.163201+00:00",
+      "id": "611",
+      "kind": "updated",
+      "url": "https://www.editorialivrea.com/ESP/preguntas/comment-page-10/#comment-611",
+      "detected": "2026-12-13T17:48:26.163201+00:00",
+      "date": "2026-12-13T17:48:26.163201+00:00",
+      "author": "RAUL PEREZ",
+      "published": "2026-12-09T08:58:36+00:00",
+      "segments": [
+        [
+          "q",
+          "¡Hola, equipo de Ivrea! Quería felicitaros por el gran Salón del Manga que habéis hecho. Tanto mis amigos como yo tuvimos una experiencia genial en vuestro stand; fue un detallazo que regalarais shikishis y me encantó vuestro stock. ¡Espero que fueran muy bien las ventas!\n\nComo coleccionista de muchas de vuestras series (Slam Dunk, GTO, Kingdom o Baki), aprovecho para dejaros una petición: ojalá pudierais rescatar en España Crows (de Hiroshi Takahashi) en edición Kanzenban, y traer también la primera parte de Kaiji (de Nobuyuki Fukumoto). ¡Encajarían brutal en vuestro catálogo!\n\nUn saludo"
+        ],
+        [
+          "a",
+          "Con la saturación que hay en el mercado y la cantidad de editoriales y tiendas que tenían stand, no nos lo esperábamos, pero al final ha terminado convirtiéndose en la segunda feria con mayor volumen de ventas de nuestra historia. ¡Ha ido muy bien! Creo que ayudó bastante el hecho de ofrecer una atención personalizada (en vez del estilo supermercado que se ha generalizado en los stands de las otras editoriales), en la que los clientes podían preguntar directamente cualquier cosa al personal que les atendía. Además, al contar con más de 10 personas atendiendo simultáneamente, no había que esperar para preguntar o comprar. Los regalos y sorteos también parece que contribuyeron al éxito. Todo una sorpresa. Gracias por el comentario y por las sugerencias. -DANIEL"
+        ]
+      ]
+    },
+    {
+      "guid": "ivrea:625:c5a87e5e154a823385fbfd6fcbf395fc8c1f5456dff7bf8cb796737764395256:2026-12-13T17:48:26.163201+00:00",
+      "id": "625",
+      "kind": "new",
+      "url": "https://www.editorialivrea.com/ESP/preguntas/comment-page-10/#comment-625",
+      "detected": "2026-12-13T17:48:26.163201+00:00",
+      "date": "2026-12-13T17:48:26.163201+00:00",
+      "author": "Coque",
+      "published": "2026-12-13T00:03:55+00:00",
+      "segments": [
+        [
+          "q",
+          "Hola Ivrea, ¿Qué sucede con el ultimo tomo de The Dangers in my Heart? El penúltimo salió en diciembre del año pasado :'("
+        ],
+        [
+          "a",
+          "Lo dices como si fuera culpa nuestra… El tomo 14 final salió en Japón el 6 de noviembre, ¡hace nada! Actualmente estamos en pleno proceso de contratación, traducción, etc. En el caso de Ivrea, lo habitual es que nuestras ediciones lleguen entre 3 y 5 meses después de su publicación en Japón. De hecho, somos una de las editoriales extranjeras que más rápido publica sus ediciones locales tras el lanzamiento japonés, y suele ser algo que nuestros lectores valoran mucho. Lo aclaramos por si alguien está leyendo esto sin conocer nuestra edición: publicamos la serie en tomos dobles, por lo que nuestro tomo 7 incluirá los tomos japoneses 13 y 14. Siendo una serie de la que siempre han salido un máximo de 2 tomos al año en Japón es lógico que una vez puestos en paralelo a la edición japonesa el intervalo se haya vuelto de 1 año entre tomo y tomo español. -DANIEL"
+        ]
+      ]
     }
   ],
   "initialised": true,
   "version": 7,
-  "last_success": "2026-12-12T11:09:54.476089+00:00"
+  "last_success": "2026-12-13T17:48:26.163201+00:00"
 }
