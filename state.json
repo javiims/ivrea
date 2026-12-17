@@ -944,6 +944,21 @@
       "hash": "c5a87e5e154a823385fbfd6fcbf395fc8c1f5456dff7bf8cb796737764395256",
       "question_hash": "9b6839fabb71a57394cc1bbcf74f80abe3b2667995757bc6a741ba9994b132c3",
       "answer_hash": "20273da4c44d8680f5dfcd15e36323960e23b8ae827e17690b57d185671426f6"
+    },
+    "627": {
+      "hash": "2f1d14d231d6fb9bd3c7d890f7d43382850cacbf227b523b17c70a43751bea11",
+      "question_hash": "8bf5a29e4300ca461e03f21c0cb46121a30e5b53d740ddaae1858f0dec412e59",
+      "answer_hash": "68b5c0c473f367b1f029afbf29c949b5fa364326d1cc13aec75a0dc02fb186ba"
+    },
+    "628": {
+      "hash": "979050d1f75950332c1e154dde61d280a34135c6aafab871484f2666411ba430",
+      "question_hash": "ca026011e25afe392a5ea85f38a84a0a636f918800c60670c8d99680142f3c78",
+      "answer_hash": "04a9a3f92a41c3f232f86eb35dd23e9afd8138c3b2486b82b0cba422e8eb72fc"
+    },
+    "629": {
+      "hash": "14e7d23db0e34f5006a6b4bb1344f0da802706635838ab9361f9fd16ea14aeca",
+      "question_hash": "fcf0f63b57ae6061214b3a953768d94a430edcefb29b95eb3612103a586ae6bd",
+      "answer_hash": "b431ea059c5b0798ee81b91f8dd6e34925170c1bc2694f81c1cf650c8d03f442"
     }
   },
   "events": [
@@ -3196,6 +3211,66 @@
         [
           "a",
           "Lo dices como si fuera culpa nuestra… El tomo 14 final salió en Japón el 6 de noviembre, ¡hace nada! Actualmente estamos en pleno proceso de contratación, traducción, etc. En el caso de Ivrea, lo habitual es que nuestras ediciones lleguen entre 3 y 5 meses después de su publicación en Japón. De hecho, somos una de las editoriales extranjeras que más rápido publica sus ediciones locales tras el lanzamiento japonés, y suele ser algo que nuestros lectores valoran mucho. Lo aclaramos por si alguien está leyendo esto sin conocer nuestra edición: publicamos la serie en tomos dobles, por lo que nuestro tomo 7 incluirá los tomos japoneses 13 y 14. Siendo una serie de la que siempre han salido un máximo de 2 tomos al año en Japón es lógico que una vez puestos en paralelo a la edición japonesa el intervalo se haya vuelto de 1 año entre tomo y tomo español. -DANIEL"
+        ]
+      ]
+    },
+    {
+      "guid": "ivrea:627:2f1d14d231d6fb9bd3c7d890f7d43382850cacbf227b523b17c70a43751bea11:2026-12-17T21:15:22.379533+00:00",
+      "id": "627",
+      "kind": "new",
+      "url": "https://www.editorialivrea.com/ESP/preguntas/comment-page-10/#comment-627",
+      "detected": "2026-12-17T21:15:22.379533+00:00",
+      "date": "2026-12-17T21:15:22.379533+00:00",
+      "author": "Rolleiro Betancur",
+      "published": "2026-12-14T19:29:12+00:00",
+      "segments": [
+        [
+          "q",
+          "Hay posibilidad de licenciar umineko?"
+        ],
+        [
+          "a",
+          "Gracias por la sugerencia. -DANIEL"
+        ]
+      ]
+    },
+    {
+      "guid": "ivrea:628:979050d1f75950332c1e154dde61d280a34135c6aafab871484f2666411ba430:2026-12-17T21:15:22.379533+00:00",
+      "id": "628",
+      "kind": "new",
+      "url": "https://www.editorialivrea.com/ESP/preguntas/comment-page-10/#comment-628",
+      "detected": "2026-12-17T21:15:22.379533+00:00",
+      "date": "2026-12-17T21:15:22.379533+00:00",
+      "author": "Sara",
+      "published": "2026-12-15T09:03:24+00:00",
+      "segments": [
+        [
+          "q",
+          "Actualmente os compro poco porque licenciáis muy poco shojo y josei, podemos esperar alguna licencia manga shojo o josei de cara a los anuncios del 23 de diciembre? Gracias. Buen día."
+        ],
+        [
+          "a",
+          "Pero dinos mejor qué títulos te gustaría que publicáramos, porque veo imposible que compraras algo por el siemple hecho de ser shojo o josei… -DANIEL"
+        ]
+      ]
+    },
+    {
+      "guid": "ivrea:629:14e7d23db0e34f5006a6b4bb1344f0da802706635838ab9361f9fd16ea14aeca:2026-12-17T21:15:22.379533+00:00",
+      "id": "629",
+      "kind": "new",
+      "url": "https://www.editorialivrea.com/ESP/preguntas/comment-page-10/#comment-629",
+      "detected": "2026-12-17T21:15:22.379533+00:00",
+      "date": "2026-12-17T21:15:22.379533+00:00",
+      "author": "Viv",
+      "published": "2026-12-15T22:54:45+00:00",
+      "segments": [
+        [
+          "q",
+          "Hola ¿ Nos podéis dar alguna pista sobre ese manhwa BL que vais a anunciar el 23?"
+        ],
+        [
+          "a",
+          "No solemos dar pistas. No aporta nada hacerlo. De todas formas falta muy poco para el directo. Si alguno de vosotros que lee esto necesita el link del stream que será el 23 de Diciembre a las 21h es este: https://www.youtube.com/IvreaEspaña -DANIEL"
         ]
       ]
     }
