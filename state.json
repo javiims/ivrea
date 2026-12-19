@@ -951,9 +951,9 @@
       "answer_hash": "68b5c0c473f367b1f029afbf29c949b5fa364326d1cc13aec75a0dc02fb186ba"
     },
     "628": {
-      "hash": "979050d1f75950332c1e154dde61d280a34135c6aafab871484f2666411ba430",
+      "hash": "045dd509dc7e632255f0cacb37a591f7fd283e4708c690bbf6853a7eef2cc42e",
       "question_hash": "ca026011e25afe392a5ea85f38a84a0a636f918800c60670c8d99680142f3c78",
-      "answer_hash": "04a9a3f92a41c3f232f86eb35dd23e9afd8138c3b2486b82b0cba422e8eb72fc"
+      "answer_hash": "ed7c976ef51a19a3b68ea9fbde372194303118fc726c8fc692ca8908aed0e134"
     },
     "629": {
       "hash": "14e7d23db0e34f5006a6b4bb1344f0da802706635838ab9361f9fd16ea14aeca",
@@ -3271,6 +3271,26 @@
         [
           "a",
           "No solemos dar pistas. No aporta nada hacerlo. De todas formas falta muy poco para el directo. Si alguno de vosotros que lee esto necesita el link del stream que será el 23 de Diciembre a las 21h es este: https://www.youtube.com/IvreaEspaña -DANIEL"
+        ]
+      ]
+    },
+    {
+      "guid": "ivrea:628:045dd509dc7e632255f0cacb37a591f7fd283e4708c690bbf6853a7eef2cc42e:2026-12-19T18:28:27.788832+00:00",
+      "id": "628",
+      "kind": "updated",
+      "url": "https://www.editorialivrea.com/ESP/preguntas/comment-page-10/#comment-628",
+      "detected": "2026-12-19T18:28:27.788832+00:00",
+      "date": "2026-12-19T18:28:27.788832+00:00",
+      "author": "Sara",
+      "published": "2026-12-15T09:03:24+00:00",
+      "segments": [
+        [
+          "q",
+          "Actualmente os compro poco porque licenciáis muy poco shojo y josei, podemos esperar alguna licencia manga shojo o josei de cara a los anuncios del 23 de diciembre? Gracias. Buen día."
+        ],
+        [
+          "a",
+          "Pero dinos mejor qué títulos te gustaría que publicáramos, porque veo imposible que compraras algo por el simple hecho de ser shojo o josei… -DANIEL"
         ]
       ]
     }
