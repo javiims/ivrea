@@ -959,6 +959,56 @@
       "hash": "14e7d23db0e34f5006a6b4bb1344f0da802706635838ab9361f9fd16ea14aeca",
       "question_hash": "fcf0f63b57ae6061214b3a953768d94a430edcefb29b95eb3612103a586ae6bd",
       "answer_hash": "b431ea059c5b0798ee81b91f8dd6e34925170c1bc2694f81c1cf650c8d03f442"
+    },
+    "630": {
+      "hash": "eadd2735849ec29c5587aaaf3c784f7433210374930312d7ed71c4cbd6e8e75d",
+      "question_hash": "05a866de5624b0e67d1b1da2e6347ec027dcf39ce7fa40341cf87f7c0d66da2a",
+      "answer_hash": "cd7ae930eff56b3a10cd0d3af8b8ca5b35a296b5e5c7e03d2322918fb3571580"
+    },
+    "631": {
+      "hash": "c64fce2e1c19c0b7bf2ae1da476963ef778b3d82b8ce3cda7582d715136f10ab",
+      "question_hash": "9974a5272b01662400b10b8384b85e63327db98aac18cb64c0b919ac07efb086",
+      "answer_hash": "69c33e7ca5afaf3c229338d885e4dae835869c154be128b3c713620d3d3640ac"
+    },
+    "632": {
+      "hash": "4a9451bcb7d955cfe15c0ec964fd6bb8973301e4529fdb1ecbf33b775b5d76d6",
+      "question_hash": "b181beb7e11090c4355d4d7f8fa19c5930d2aacd80926654d21edcc5bccb45ac",
+      "answer_hash": "4b9c7038b9373e00e6873333eb0817ed5300767cb03a82e62ac4a582a52eb28f"
+    },
+    "633": {
+      "hash": "d889a2cfec213c325774ae9c21a7d1c8da61f864052a2e2a6773a8a2b36ff0f2",
+      "question_hash": "a07a6bdd2914d5b1bd75304b820e4c4fdbd03c87d70fe8545fecce054361b2c4",
+      "answer_hash": "7a5a25bbbd51d2d6a9e43f0498da02554ca3d46a73ec0bcb174b9b963bd36c11"
+    },
+    "634": {
+      "hash": "44d856f77b3e29c096f889c210d0241de780d157f8c9dd79042c02fb181006f4",
+      "question_hash": "f8fa47ffa47ed7627559ae4d1d4bc18d3b99fc23fdf1ed0c5fb00d625c092d30",
+      "answer_hash": null
+    },
+    "635": {
+      "hash": "f46400e8910b85d8e9db604cf3a2494c59cefd7cff9c24fc6ea1e98109d88472",
+      "question_hash": "867938cba863f616668453c0ab277ef16a8d531c02b9e8542444d6444b57c552",
+      "answer_hash": "f435379882b1e8847291e7cb9f239b31909e12d8dce01fd61d7dcb41e012ad1a"
+    },
+    "636": {
+      "hash": "ef8b19ddf87c69ca83039c02a7a3c4623ccc9048327d1bd7d385cd26463a7f70",
+      "question_hash": "fd25b6e918eadf3372f9350a90af098210fb9036749848ee1711db9837590da5",
+      "answer_hash": "48a6e88e7f90bd615fd5fa933cf666266b0c0041a2f2e31dec7d9e1e86eb28ce"
+    },
+    "637": {
+      "hash": "d3f2ef00742239845f7a2be21c89c3855ac842e49475b3d7cf636bb27556898f",
+      "question_hash": "9fe21eb7d8486ef40b540ab481af973aa4fbdabac2a26545cf74f0e045b63860",
+      "answer_hash": "f74bb04fe3dad5c8de1fe2c3b3f96d0e2b1d281a785c9c984df46a2a8aa0270f"
+    },
+    "638": {
+      "hash": "ad9fc6b6a4f58afb1129ccb62b3912d4ae906bc0cf68a819a7f48db79fae3d09",
+      "question_hash": "5f2beaf55f7272631d9ee16c1f47be93564bb54ba5c3952c0d279096932d81ed",
+      "answer_hash": "98e612f4cdda24b5e430234b6976e726ac9bc454fb987a4a50ad0f6ea66123c6"
+    },
+    "639": {
+      "hash": "df48fb7865b3c3eb2becae4338b6a42d70d819d4faee08e5884897b26d392012",
+      "question_hash": "d9ccece1cba021d436c3eda5ba55a502bb1e931a9c549ccb78809bb5b1f28e16",
+      "answer_hash": "4af7b34d72fa08e9b5bfed46ad17fc2797d0935de5dcd0e374494164774ab7b7"
     }
   },
   "events": [
@@ -3291,6 +3341,214 @@
         [
           "a",
           "Pero dinos mejor qué títulos te gustaría que publicáramos, porque veo imposible que compraras algo por el simple hecho de ser shojo o josei… -DANIEL"
+        ]
+      ]
+    },
+    {
+      "guid": "ivrea:630:eadd2735849ec29c5587aaaf3c784f7433210374930312d7ed71c4cbd6e8e75d:2026-12-20T18:25:02.744956+00:00",
+      "id": "630",
+      "kind": "new",
+      "url": "https://www.editorialivrea.com/ESP/preguntas/comment-page-10/#comment-630",
+      "detected": "2026-12-20T18:25:02.744956+00:00",
+      "date": "2026-12-20T18:25:02.744956+00:00",
+      "author": "Loki Iperalero",
+      "published": "2026-12-17T20:28:42+00:00",
+      "segments": [
+        [
+          "q",
+          "¡Buenas tardes!\nQuería preguntar si existiría la posibilidad de que publicáseis en España alguna de las novelas ligeras de XXXXXXXXXXXXXX, como XXXXXX, XXXXXX, XXXXXX o XXXXXX.\n\nCreo que XXXXXX sería una magnífica opción para empezar, ya que XXXXXX y XXXXXX son dos de los personajes más populares de la franquicia y cuentan con un fandom muy numeroso en España.\n\nMe encantaría poder disfrutar de estas historias en español y en formato físico. Creo que habría lectores interesados en adquirirlas.\n\n¡Muchas gracias por vuestro tiempo y por tener en cuenta la sugerencia!"
+        ],
+        [
+          "a",
+          "Esto es algo que deberías preguntarle/sugerirle a la editorial que publica la serie en España. Aun si nos interesara los japoneses le darían absoluta preferencia a ellos. -DANIEL"
+        ]
+      ]
+    },
+    {
+      "guid": "ivrea:631:c64fce2e1c19c0b7bf2ae1da476963ef778b3d82b8ce3cda7582d715136f10ab:2026-12-20T18:25:02.744956+00:00",
+      "id": "631",
+      "kind": "new",
+      "url": "https://www.editorialivrea.com/ESP/preguntas/comment-page-10/#comment-631",
+      "detected": "2026-12-20T18:25:02.744956+00:00",
+      "date": "2026-12-20T18:25:02.744956+00:00",
+      "author": "Loki",
+      "published": "2026-12-17T20:38:36+00:00",
+      "segments": [
+        [
+          "q",
+          "Buenas, me gustaría saber si hay fecha de salida para el tomo 26 de Hanako-Kun, el fantasma del lavabo."
+        ],
+        [
+          "a",
+          "Está respondido esto mismo apenas unos mensajes más abajo. El tomo 26 de Hanako-kun, el Fantasma del Lavabo salió a la venta en Japón hace unos 15 días. Hay que tener en cuenta que las negociaciones para conseguir los derechos de publicación no comienzan hasta que el libro ya está a la venta en Japón. A eso hay que añadirle los plazos de traducción, rotulación e impresión. Lo habitual es que, desde su lanzamiento en Japón, podamos publicar nuestra edición en España entre 3 y 4 meses después. De hecho, solemos ser una de las primeras editoriales extranjeras en publicar los nuevos tomos tras su salida en Japón. En cuanto tengamos confirmada la fecha de publicación, la anunciaremos, como siempre, en el calendario de nuestra web (https://www.editorialivrea.com/ESP/proximas/) . Saludos! -DANIEL"
+        ],
+        [
+          "q",
+          ")"
+        ]
+      ]
+    },
+    {
+      "guid": "ivrea:632:4a9451bcb7d955cfe15c0ec964fd6bb8973301e4529fdb1ecbf33b775b5d76d6:2026-12-20T18:25:02.744956+00:00",
+      "id": "632",
+      "kind": "new",
+      "url": "https://www.editorialivrea.com/ESP/preguntas/comment-page-10/#comment-632",
+      "detected": "2026-12-20T18:25:02.744956+00:00",
+      "date": "2026-12-20T18:25:02.744956+00:00",
+      "author": "Eric",
+      "published": "2026-12-17T23:05:44+00:00",
+      "segments": [
+        [
+          "q",
+          "Buenas, venía a agradecer que en el segundo volumen de la boticaria hayáis podido incluir las páginas a color de la revista, no lo esperaba y fue pasar la página y alegrarme al verlo."
+        ],
+        [
+          "a",
+          "Gracias ti por seguir la serie. Como es habitual, siempre que desde japón tienen disponible y nos envían el material, nosotros lo incluimos con gusto. -DANIEL"
+        ]
+      ]
+    },
+    {
+      "guid": "ivrea:633:d889a2cfec213c325774ae9c21a7d1c8da61f864052a2e2a6773a8a2b36ff0f2:2026-12-20T18:25:02.744956+00:00",
+      "id": "633",
+      "kind": "new",
+      "url": "https://www.editorialivrea.com/ESP/preguntas/comment-page-10/#comment-633",
+      "detected": "2026-12-20T18:25:02.744956+00:00",
+      "date": "2026-12-20T18:25:02.744956+00:00",
+      "author": "Sara",
+      "published": "2026-12-18T01:36:48+00:00",
+      "segments": [
+        [
+          "q",
+          "Bueno, la mayoría de las demografías que publicáis actualmente son shonen o seinen así que sí podéis decir que la gente os compra porque licenciáis mayoritariamente obras de esas demografías, obviamente no te van a gustar todas las obras de una demografía, pero existen las preferencias."
+        ],
+        [
+          "a",
+          "No termino de entender lo que quieres expresar. Si alguien viniese a pedir «más shonen» o «más seinen», le respondería exactamente lo mismo: que sería mejor que me indicase qué series concretas le gustaría leer, ya que no veo creíble que alguien compre cualquier manga simplemente por pertenecer a una determinada demografía. Y esto es evidente, porque, de lo contrario, no habría tanto fracasos estrepitosos como grandes éxitos dentro del shonen y el seinen, dependiendo de la serie en concreto de la que estemos hablando."
+        ],
+        [
+          "q",
+          "Igualmente si me preguntáis por títulos específicos que respondan a mi gusto: Kanata Kara, Red River, Basara, Tonari no Stella o Spring Storm and Monster estarían bien. También molaría una reedición de Dengeki Daisy ahora de cara al anime. Aunque también si Ivrea se quiere marcar un Chihayafuru 👀…\n\nCualquiera de estos sería muy bienvenido por mi parte.\n\nGracias."
+        ],
+        [
+          "a",
+          "Nos mencionas varias obras de Hakusensha, editorial con la que hemos roto relaciones. Es una empresa difícil de tratar y con un personal bastante particular, por lo que muy pocas de sus series han llegado a España. En cuanto a Dengeki Daisy, me consta que el equipo de derechos está valorando la posibilidad de publicar una nueva edición, pero, por el momento, prefieren esperar para ver qué repercusión tiene el anime. Saludos. -DANIEL"
+        ]
+      ]
+    },
+    {
+      "guid": "ivrea:634:44d856f77b3e29c096f889c210d0241de780d157f8c9dd79042c02fb181006f4:2026-12-20T18:25:02.744956+00:00",
+      "id": "634",
+      "kind": "new",
+      "url": "https://www.editorialivrea.com/ESP/preguntas/comment-page-10/#comment-634",
+      "detected": "2026-12-20T18:25:02.744956+00:00",
+      "date": "2026-12-20T18:25:02.744956+00:00",
+      "author": "Bintang",
+      "published": "2026-12-18T06:23:37+00:00",
+      "segments": [
+        [
+          "q",
+          "Hola Ivrea, me gustaría muchísimo que publicárais Boku no kanojo ga kawaii sugiru!!! Es genial y creo que va muy bien con vuestra línea editorial. Muchísimas gracias!\n\n((Muchas gracias por la sugerencia. ¿Podrías contarnos qué entiendes exactamente por «nuestra línea editorial»? Nos gustaría conocer tu punto de vista, porque en realidad publicamos manga y webtoons de lo más variados, tanto por temática como por género. Por eso, nos resulta interesante saber qué percepción tenéis de nuestro catálogo y a qué os referís exactamente cuando hacéis este tipo de comentarios. -DANIEL)))"
+        ]
+      ]
+    },
+    {
+      "guid": "ivrea:635:f46400e8910b85d8e9db604cf3a2494c59cefd7cff9c24fc6ea1e98109d88472:2026-12-20T18:25:02.744956+00:00",
+      "id": "635",
+      "kind": "new",
+      "url": "https://www.editorialivrea.com/ESP/preguntas/comment-page-10/#comment-635",
+      "detected": "2026-12-20T18:25:02.744956+00:00",
+      "date": "2026-12-20T18:25:02.744956+00:00",
+      "author": "Hoku",
+      "published": "2026-12-18T07:21:09+00:00",
+      "segments": [
+        [
+          "q",
+          "Quiero recomendar dos series muy buenas: koibito ijou yuujin miman y otra que se llama Haninmae no koibito. Gracias por todo!!!"
+        ],
+        [
+          "a",
+          "Muchas gracias por sugerir! Saludos! -DANIEL"
+        ]
+      ]
+    },
+    {
+      "guid": "ivrea:636:ef8b19ddf87c69ca83039c02a7a3c4623ccc9048327d1bd7d385cd26463a7f70:2026-12-20T18:25:02.744956+00:00",
+      "id": "636",
+      "kind": "new",
+      "url": "https://www.editorialivrea.com/ESP/preguntas/comment-page-10/#comment-636",
+      "detected": "2026-12-20T18:25:02.744956+00:00",
+      "date": "2026-12-20T18:25:02.744956+00:00",
+      "author": "Eduardo",
+      "published": "2026-12-18T11:20:47+00:00",
+      "segments": [
+        [
+          "q",
+          "Buenos días, venía a aportar una idea en cuanto a las novelas ligeras, aunque muy posiblemente ya habéis pensado en ello con mucha más información al respecto que yo. Creéis que un formato de tamaño igual y con un precio similar al japonés funcionaría bien? Me explico, en Japón las novelas ligeras suelen costar en torno a 700 yenes (creo que unos cuatro euros) No game no life, por poner un ejemplo cuesta 580 el primer volumen. El papel además, aunque no está mal, no es de tan buena calidad como el que se usa en España para mangas y estas novelas. Bajo mi punto de vista entiendo a las novelas ligeras como algo muy barato para comprar de cuando en cuando (sin tener idea de la economía japonesa y el coste de vida ahí para que una novela ligera sea algo «barato»). Si usarais el papel más barato posible y un tamaño igual al japonés, no sería factible producir más novelas por «menos dinero» y venderlo a 7 u 8 euros?\nEvidentemente tiene que haber un interés por una serie para empezar, aún así considero que estamos tratando en España a este tipo de novelas como novelas al uso, cuando son colecciones de libros baratos de una misma serie.\nEl tamaño en sí también me parece un punto a tener en cuenta, los libros en España suelen ser grandes, pero las novelas ligeras son tan pequeñas que prácticamente caben en el bolsillo de un pantalón u ocupan poco en una mochila. Los tamaños que he ido comprando hasta ahora de vuestra y otras editoriales se me ha hecho un poco aparatoso.\nDe nuevo, esto lo digo con el desconocimiento de saber qué tan rentable sería producir algo tan barato después de pagar licencias y demás.\nPero si queréis hacer alguna prueba, Mushoku Tensei (pese a sus polémicas en las redes sociales) y Alya Sometimes Hides Her Feelings in Russian podrían ser buenas opciones ya que son series vigentes hoy en día. O Higehiro, que ya habéis publicado su manga y creo que la novela tiene 5 volúmenes.\nUn saludo 😀"
+        ],
+        [
+          "a",
+          "Te agradezco mucho un mensaje tan elaborado. Siempre es un reto responder a este tipo de mensajes, porque requieren tanto trabajo por parte de quien responde como por parte de quien los escribe. Pero precisamente creo que son planteamientos como este los que hacen interesante esta sección.\nVoy a empezar con una frase que suelo repetir mucho en mi día a día: «Si las cosas son de una determinada manera, en la inmensa mayoría de los casos es simplemente porque no pueden ser de otra». Voy a ir desgranando tu planteamiento siguiendo el mismo orden que has utilizado.\n– Tema precios: Hacer una comparación del precio actual de un libro en Japón, convertido a euros utilizando el valor del yen en uno de sus niveles más bajos de las últimas décadas, y sin tener en cuenta su relación con el resto de los precios del país, sirve de poco. Tengamos en cuenta que un menú de McDonald’s en Japón cuesta unos 4,40 euros, mientras que aquí, en España, supera los 10 euros. Un manga como Sakamoto Days cuesta unos 2,80 euros en Japón, mientras que en España el precio medio de un tomo standard ronda los 9 o 10 euros (una cifra que, por otra parte, es más o menos la misma que encontramos en el resto de Occidente).\nNo podemos esperar que las novelas japonesas tengan aquí los mismos precios que en Japón cuando prácticamente ningún otro producto en España cuesta lo mismo que en el Japón actual.\nLos precios de las novelas en Japón se explican por tres factores que resulta imposible reproducir aquí: 1) Un mercado masivo gracias a una población que triplica la de España y una larga tradición lectora. Una realidad que no se puede construir de un día para otro, sino que requiere décadas de trabajo y una sociedad con una determinada inclinación hacia la lectura. 2) Una moneda que se ha devaluado enormemente respecto a su valor histórico, lo que ha convertido a Japón en un país muy barato en comparación con Europa, algo que no ha sido así a lo largo de su historia. 3) La disponibilidad de papeles y formatos que aquí en Europa no existen y que, si existieran, probablemente serían rechazados por el lector medio por ofrecer una calidad inferior a la que está acostumbrado, tanto en gramaje como en tamaño. Todos los editores que han intentado introducir propuestas de este tipo en España han fracasado.\nEn resumen, no es posible poner una novela al mismo precio que en Japón. Como mucho, podemos establecer un precio que guarde cierta relación con lo que cuestan los mangas y otros productos de consumo masivo en España.\nEs decir, si un manga cuesta 500 yens en Japón y una novela como las de Haruhi Suzumiya ronda los 800 yens, aproximadamente un 60 % más que un manga, podemos intentar mantener una proporción similar en España, haciendo cierto esfuerzo y asumiendo determinados riesgos. Pero difícilmente podremos ir más allá. En su momento, hace unos 15 años, intentamos situarnos por debajo de esa proporción y las cuentas sencillamente no salían. Al final, todos los editores han acabado asumiendo que, con el nivel de ventas medio que tienen las novelas, esa diferencia debe ser superior al 60 %. Básicamente, ya se ha intentado hacer de otra manera y no ha funcionado.\n-Tema formatos: Actualmente nosotros trabajamos únicamente con B6 y tankoubon como formatos para novelas. Son los dos formatos más pequeños que se utilizan en manga y también están entre los más reducidos que encontramos en el mercado editorial español. Utilizar formatos todavía más pequeños, teniendo en cuenta las tiradas reducidas y el peso que tienen los costes fijos en este tipo de libro, supondría un ahorro muy marginal sobre el coste total. Difícilmente permitiría reducir los precios de venta mas que unos centimos. Al final, perderías mucho más en visibilidad y en lectores descontentos por tratarse de libros incómodos de leer de lo que ganarías.\n-Series que propones: Higehiro fue un fracaso en su versión manga, por lo que difícilmente sería una serie viable en formato novela. En cuanto a Aya y Mushoku Tensei, si preguntásemos a sus respectivas editoriales japonesas si estarían dispuestas a vendernos los derechos, lo primero que harían sería consultar al editor español del manga para saber si está interesado y darle prioridad. No resulta práctico y, además, sería una situación bastante incómoda de cara tanto a las editoriales japonesas como a la competencia. Por tanto, ninguna de las tres opciones está tan cerca de ser viable como podría parecer.\nGracias por escribir, te mando un abrazo. -LEANDRO"
+        ]
+      ]
+    },
+    {
+      "guid": "ivrea:637:d3f2ef00742239845f7a2be21c89c3855ac842e49475b3d7cf636bb27556898f:2026-12-20T18:25:02.744956+00:00",
+      "id": "637",
+      "kind": "new",
+      "url": "https://www.editorialivrea.com/ESP/preguntas/comment-page-10/#comment-637",
+      "detected": "2026-12-20T18:25:02.744956+00:00",
+      "date": "2026-12-20T18:25:02.744956+00:00",
+      "author": "paco",
+      "published": "2026-12-19T03:01:59+00:00",
+      "segments": [
+        [
+          "q",
+          "Sé que no hay nada que hacer con 3×3 Eyes. Pero se me ocurrió otra idea después de los tomos 4×1, que como indicáis no es buena idea, tal vez una edición en 12 tomos y cofre completo (con las 2 partes siguientes) que todo salga de una vez. Una edición limitada de 600 ejemplares a un precio de 120-150 euros el cofre completo. Lo siento por insistir.\n\nY gracias por acordaros de los clásicos."
+        ],
+        [
+          "a",
+          "Hombre, no vende 600 ejs a 15 euros mucho menos va a venderlos a 120 o 150 euros… Ojalá fuera así de sencillo. Piensa que todas estas opciones nosotros las analizamos siempre. No es que descartamos cosas sin más. -DANIEL"
+        ]
+      ]
+    },
+    {
+      "guid": "ivrea:638:ad9fc6b6a4f58afb1129ccb62b3912d4ae906bc0cf68a819a7f48db79fae3d09:2026-12-20T18:25:02.744956+00:00",
+      "id": "638",
+      "kind": "new",
+      "url": "https://www.editorialivrea.com/ESP/preguntas/comment-page-11/#comment-638",
+      "detected": "2026-12-20T18:25:02.744956+00:00",
+      "date": "2026-12-20T18:25:02.744956+00:00",
+      "author": "Gonza",
+      "published": "2026-12-19T09:32:51+00:00",
+      "segments": [
+        [
+          "q",
+          "Buenas, hay posibilidades que puedan licenciar el manga «taiga of génesis»? Gracias"
+        ],
+        [
+          "a",
+          "Como sabes no podemos responder a este tipo de consultas, ya que la llegada de nuevos títulos depende de muchos factores y, además, por temas de negociaciones y la cantidad de competidores que hay no nos resulta conveniente hacer público qué obras nos interesan o estamos valorando. Te agradecemos mucho la recomendación. -DANIEL"
+        ]
+      ]
+    },
+    {
+      "guid": "ivrea:639:df48fb7865b3c3eb2becae4338b6a42d70d819d4faee08e5884897b26d392012:2026-12-20T18:25:02.744956+00:00",
+      "id": "639",
+      "kind": "new",
+      "url": "https://www.editorialivrea.com/ESP/preguntas/comment-page-11/#comment-639",
+      "detected": "2026-12-20T18:25:02.744956+00:00",
+      "date": "2026-12-20T18:25:02.744956+00:00",
+      "author": "Sara",
+      "published": "2026-12-20T16:14:54+00:00",
+      "segments": [
+        [
+          "q",
+          "Bueno, pues si no tenéis relaciones con Hakusensha, dejadme que os insista en mis otras recomendaciones: Basara (Shogakukan) quizás en formato de tomos dobles, Red River (también de Shogakukan), Tonari no Stella (Kodansha) y Chihayafuru (Kodansha también). Son muy buenas obras y algunas muy pedidas.\n\nTambién un shojo cortito (solo 2 tomos) de la revista Dessert que me encantaría que alguien nos licenciase: Banira to Orenji. Horeta Hareta Panda también es una monada de manga shojo y bastante popular últimamente (también de la Dessert)"
+        ],
+        [
+          "a",
+          "¡Ah, pensaba que se entendía por el contexto! Pero sí, el resto de series que mencionabas en tu mensaje anterior son títulos que, por supuesto, no presentan ningún impedimento tangible. Ya los había añadido a nuestra lista de títulos que nos recomiendan. Te agradezco el que hayas vuelto a mencionar esos títulos como las nuevas propuestas. No será algo inmediato y tampoco creo que los anuncios del día 23 te vayan a dar grandes alegrías en ese sentido, pero puedo asegurarte que a lo largo de 2027 irás viendo más shojos de nuestra parte. ¡Un saludo! -DANIEL"
         ]
       ]
     }
