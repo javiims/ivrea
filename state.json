@@ -1009,6 +1009,36 @@
       "hash": "df48fb7865b3c3eb2becae4338b6a42d70d819d4faee08e5884897b26d392012",
       "question_hash": "d9ccece1cba021d436c3eda5ba55a502bb1e931a9c549ccb78809bb5b1f28e16",
       "answer_hash": "4af7b34d72fa08e9b5bfed46ad17fc2797d0935de5dcd0e374494164774ab7b7"
+    },
+    "641": {
+      "hash": "96664d8ebe837efff7a69ad168c0b1281f7a2a662f5d1b68d44b4639a50265b6",
+      "question_hash": "d7511bd583e08b3768b6f31d4b66d99fb5f5bca8f6968744f46da4be765ae025",
+      "answer_hash": "0fd33ed4b3eb524f4aa1562a543768a4aa4230f8a6d2f1a3162da5da09eace34"
+    },
+    "642": {
+      "hash": "2d80f3619fbca90cb3ff39469c44b8d37dccfe4bf677d6587c9236c69b02471f",
+      "question_hash": "a6902f6bfe50a94c606572968be3953e70d2e711ede16f44617286f671888bc5",
+      "answer_hash": "ec50549d2696ffc71897db8fe3755140cfaf51abb558d578f4870ab5fe7a9406"
+    },
+    "643": {
+      "hash": "2e1d05b36c43d7fb674a642ce0601e3f38c5265bdba4133acbf527dfe9878ecc",
+      "question_hash": "ef5cc74a61dca9caf7add5e7feb8de32bd1694f12ce1262f06a906369cda8013",
+      "answer_hash": "7ca32e78c8b01754d2622d881b6bb7f8e778a2669dade01494eca9f5b3a7eb97"
+    },
+    "644": {
+      "hash": "4724f33763c5e0065f1897ec2559747d468803fba5caf26620c191495e14f283",
+      "question_hash": "c15fc5053b7355d5fefb41254eee06b20f825c8748caf7c18de422922b4f2e0b",
+      "answer_hash": "a70fb83e740bf0dc58a1776254c0c32ecb0d8afbf8637336095f37359e0aaf65"
+    },
+    "645": {
+      "hash": "40e06d05f96ce3afcb68249d2e558012477b9daa84529e1b796bb8b7f7fbe666",
+      "question_hash": "0a7d205dd84fd12c5be5860ada564c8e48b7c8aceecf2a534c2bfd2d9ae499f4",
+      "answer_hash": "ad7b9d2435401fddb6184e1a4e7d7f3852c698fa252eb3819d9eaf2c7bafa823"
+    },
+    "646": {
+      "hash": "c147e42680abc6cada7c794668bc3686f81f5384be06c06a30e3c819d9a537fc",
+      "question_hash": "407ea0a2ddedb2c8eccfa760d1086e03d63c7ba15bb5cf790eff12e1bb817ffb",
+      "answer_hash": "f17c9907c5442e8f9f459612d6f3d30b088cdedfe1af70c37b2b5b5fe3ac68b8"
     }
   },
   "events": [
@@ -3549,6 +3579,130 @@
         [
           "a",
           "¡Ah, pensaba que se entendía por el contexto! Pero sí, el resto de series que mencionabas en tu mensaje anterior son títulos que, por supuesto, no presentan ningún impedimento tangible. Ya los había añadido a nuestra lista de títulos que nos recomiendan. Te agradezco el que hayas vuelto a mencionar esos títulos como las nuevas propuestas. No será algo inmediato y tampoco creo que los anuncios del día 23 te vayan a dar grandes alegrías en ese sentido, pero puedo asegurarte que a lo largo de 2027 irás viendo más shojos de nuestra parte. ¡Un saludo! -DANIEL"
+        ]
+      ]
+    },
+    {
+      "guid": "ivrea:641:96664d8ebe837efff7a69ad168c0b1281f7a2a662f5d1b68d44b4639a50265b6:2026-12-23T10:05:16.920069+00:00",
+      "id": "641",
+      "kind": "new",
+      "url": "https://www.editorialivrea.com/ESP/preguntas/comment-page-11/#comment-641",
+      "detected": "2026-12-23T10:05:16.920069+00:00",
+      "date": "2026-12-23T10:05:16.920069+00:00",
+      "author": "Yildiz",
+      "published": "2026-12-20T17:21:11+00:00",
+      "segments": [
+        [
+          "q",
+          "Me encantaría que publicárais el manga My boyish girlfriend!!! No creéis que funcionaría muy bien? Creo que gustaría bastante por el tipo de manga que se publica hoy día… Muchas gracias"
+        ],
+        [
+          "a",
+          "Te agradecemos la sugerencia. De todas formas, no tenemos muy claro a qué te refieres exactamente con eso de que «gustaría bastante por el tipo de manga que se publica hoy en día». Basta con echar un vistazo general a nuestro catálogo para comprobar que no publicamos un único tipo de manga: apostamos por historias muy diferentes, dirigidas a públicos y lectores de todo tipo. Además, en España se publican muchísimos títulos distintos cada mes entre todas las editoriales, por lo que resulta imposible hablar de un estilo predominante o de una única tendencia en el mercado español actual. -DANIEL"
+        ]
+      ]
+    },
+    {
+      "guid": "ivrea:642:2d80f3619fbca90cb3ff39469c44b8d37dccfe4bf677d6587c9236c69b02471f:2026-12-23T10:05:16.920069+00:00",
+      "id": "642",
+      "kind": "new",
+      "url": "https://www.editorialivrea.com/ESP/preguntas/comment-page-11/#comment-642",
+      "detected": "2026-12-23T10:05:16.920069+00:00",
+      "date": "2026-12-23T10:05:16.920069+00:00",
+      "author": "Iván",
+      "published": "2026-12-20T17:28:38+00:00",
+      "segments": [
+        [
+          "q",
+          "((Muchas gracias por la sugerencia. ¿Podrías contarnos qué entiendes exactamente por «nuestra línea editorial»? Nos gustaría conocer tu punto de vista, porque en realidad publicamos manga y webtoons de lo más variados, tanto por temática como por género. Por eso, nos resulta interesante saber qué percepción tenéis de nuestro catálogo y a qué os referís exactamente cuando hacéis este tipo de comentarios. -DANIEL)))\n\nVi que pusisteis eso en un comentario de otra persona. Os diré mis series que tengo con vosotros, que por cierto, sois mi editorial favorita por personalidad y por catálogo. Aproximadamente el 70% de la colección que tengo es vuestra. Además, hay algunos autores como Araki, Takehiko Inoue o One, que me chocaría ver en otras editoriales. Es como si pensase en ellos y automáticamente en Ivrea. Creo que encajan con vosotros. Y las series que menciono a continuación me cuajan con vuestra personalidad.\n\nAñado que me tomo tan en serio y valoro tanto el trabajo de editorial (traducción, maquetación, transparencia, buenas praxis, etc…) que, antes de comprar nada, mi primer filtro es la editorial (hay incluso dos de ellas, sin mencionarlas, que me da igual la serie que licencien, jamás les compraré y eso que una de ellas es muy fuerte). El segundo filtro es el dibujo y la mano del dibujante (si no me gusta el dibujo, no leo ni compro). El tercer filtro es si me gusta la historia y demás, aunque a veces éste me lo salto y me dejo guiar por mi intuición (además de que si es vuestro, me es una garantía). Me gusta comprar a veces más o menos a ciegas, me llevo gratas sorpresas.\n\nUn ejemplo es Moscow 2160, que compré el primer tomo en lacomicqueria junto con otros, que lo tengo de camino. Sólo vi un par de imágenes en google y descubrí la serie siguiendo vuestras noticias. La sinopsis pinta bien, es de Ivrea, me gusta el dibujo… Nada puede salir mal!\n\nCerradas:\n– Mob Psycho 100 + One shot de Reigen\n– Slam Dunk Kanzenban\n– One shot Baoh, el visitante\n– Jojo parte 2\n\nAl día:\n– Versus\n– Moscow 2160\n\nNo al día pero voy comprando:\n– One Punch Man (27 tomos)\n– Jojo parte 1 (1 tomo) y parte 5 (3 tomos)\n– Dr. Stone (15 tomos)\n\nPendiente de empezar:\n– REAL\n– Yu Yu Hakusho Kanzenban\n– Jojo parte 3 y 4\n\nPerdón por la biblia que os tocará leer en mi comentario, jajaja. Espero haber aportado algo. Seguid así y ánimo,"
+        ],
+        [
+          "a",
+          "¡Muchísimas gracias por un mensaje así! No te imaginas la ilusión que nos hace saber que valoras tanto nuestro trabajo y que Ivrea ocupa un lugar tan importante en tu colección. Que confíes en nuestro criterio hasta el punto de animarte a comprar series casi a ciegas es un reconocimiento enorme para todo el equipo. Nos encanta conocer las colecciones de nuestros lectores y saber que detrás de cada tomo hay alguien que aprecia todo el trabajo que hacemos. ¡Y nada de pedir perdón por la biblia! Al contrario, comentarios como el tuyo nos alegran el día y nos dan muchísimos ánimos para seguir adelante. ¡Esperamos seguir acompañándote con muchos tomos más durante muchísimos años! ¡Gracias de corazón por tu fidelidad y por estar ahí! -DANIEL"
+        ]
+      ]
+    },
+    {
+      "guid": "ivrea:643:2e1d05b36c43d7fb674a642ce0601e3f38c5265bdba4133acbf527dfe9878ecc:2026-12-23T10:05:16.920069+00:00",
+      "id": "643",
+      "kind": "new",
+      "url": "https://www.editorialivrea.com/ESP/preguntas/comment-page-11/#comment-643",
+      "detected": "2026-12-23T10:05:16.920069+00:00",
+      "date": "2026-12-23T10:05:16.920069+00:00",
+      "author": "Nayhim",
+      "published": "2026-12-20T19:40:03+00:00",
+      "segments": [
+        [
+          "q",
+          "Buenas una pregunta ya habeis sacado LOVE Hina\nY mi pregunta es hay alguna posibilidad de traer de vuelta Negima del mismo autor,\nPor otra parte también me gustaría recomendar Kenichi ahora que el Autor ha sacado Kenichi2 hay alguna posibilidad?\nTambién me gustaría que sacarais Beelzebub si Cosmos tiene éxito hay posibilidad?\nThe Prince of tennis ha sacado nueva temporada de anime the New Prince of tennis hay alguna posibilidad de traerlo? Ya que es una manga que saco la editorial desaparecida hace años Glenat\nHay alguna posibilidad de que salga Diamond no ace en España manga?\nO también Ahiru no sora?\nGracias de antemano"
+        ],
+        [
+          "a",
+          "¡Gracias por las sugerencias! Como sabrás, no podemos responder a preguntas directas del tipo «¿Vais a publicar X serie?». Si lo hiciéramos, directos como el que vamos a realizar el próximo día 23 en nuestro canal de YouTube, en el que presentaremos nuevos títulos, perderían todo el sentido. Lo mismo se aplica a confirmar si tenemos interés en determinadas obras. La llegada de una licencia depende de muchos factores y, además, adelantar información sobre posibles negociaciones sería contraproducente si estuviéramos trabajando para conseguir alguna de ellas. Hay algo que siempre mencionamos: no todo lo que hemos publicado en el pasado es susceptible de recibir una nueva edición. Y esto también se aplica a las obras que fueron publicadas en su momento por editoriales que ya han desaparecido. Lo importante es valorar si existe una demanda real por parte de los lectores a día de hoy por esos títulos que nos comentas. ¡Habrá que ver qué nos depara el futuro! Por otro lado, hemos eliminado tu consulta sobre la serie que publicó otra editorial que sigue en activo. Aunque es posible que ya no tengan la obra a la venta, lo más probable es que los derechos sigan estando en sus manos, así que te recomendamos consultarles directamente a ellos. -DANIEL"
+        ]
+      ]
+    },
+    {
+      "guid": "ivrea:644:4724f33763c5e0065f1897ec2559747d468803fba5caf26620c191495e14f283:2026-12-23T10:05:16.920069+00:00",
+      "id": "644",
+      "kind": "new",
+      "url": "https://www.editorialivrea.com/ESP/preguntas/comment-page-11/#comment-644",
+      "detected": "2026-12-23T10:05:16.920069+00:00",
+      "date": "2026-12-23T10:05:16.920069+00:00",
+      "author": "Giuseppe Junco delgado",
+      "published": "2026-12-21T13:39:51+00:00",
+      "segments": [
+        [
+          "q",
+          "buenos dias o tardes, queria saber si estan interesados en publicar más cosas de madoka magica, como uno de mis preferidos spin off, Puella magi homura tamura, manga absurdo de comedia de la franquicia, tiene intereses de licenciar mangas asi como homura tamura? gracias por leer de antemano."
+        ],
+        [
+          "a",
+          "Habrá más series de Madoka Magica en el futuro. De hecho, me consta que el equipo de derechos ha avanzado en las negociaciones para adquirir nuevas series de la franquicia. Quizás podamos dar alguna novedad al respecto durante nuestro directo de anuncios en YouTube, el día 23 de Diciembre a las 21h. 😉 Te dejo el link directo al stream: https://www.youtube.com/watch?v=i9igPraoXes -DANIEL"
+        ]
+      ]
+    },
+    {
+      "guid": "ivrea:645:40e06d05f96ce3afcb68249d2e558012477b9daa84529e1b796bb8b7f7fbe666:2026-12-23T10:05:16.920069+00:00",
+      "id": "645",
+      "kind": "new",
+      "url": "https://www.editorialivrea.com/ESP/preguntas/comment-page-11/#comment-645",
+      "detected": "2026-12-23T10:05:16.920069+00:00",
+      "date": "2026-12-23T10:05:16.920069+00:00",
+      "author": "Nameless",
+      "published": "2026-12-21T15:38:49+00:00",
+      "segments": [
+        [
+          "q",
+          "Gracias por sus ediciones y me gustaría recomendar un título que ojalá consideren en traerlo en el futuro se llama «Kimi to Koete Koi ni Naru/ With You, Our Love Will Make It Through» aka el perro azul xd por favor 🙏🏻"
+        ],
+        [
+          "a",
+          "Gracias. -DANIEL"
+        ]
+      ]
+    },
+    {
+      "guid": "ivrea:646:c147e42680abc6cada7c794668bc3686f81f5384be06c06a30e3c819d9a537fc:2026-12-23T10:05:16.920069+00:00",
+      "id": "646",
+      "kind": "new",
+      "url": "https://www.editorialivrea.com/ESP/preguntas/comment-page-11/#comment-646",
+      "detected": "2026-12-23T10:05:16.920069+00:00",
+      "date": "2026-12-23T10:05:16.920069+00:00",
+      "author": "Andrés",
+      "published": "2026-12-22T20:13:02+00:00",
+      "segments": [
+        [
+          "q",
+          "Buenos días, el otro día me enteré que se dejó el manga de Kill la Kill a medias y todo eso, pero aun así no hacéis mas el tercer tomo del manga? Porque los dos primeros siguen disponibles mientras que el tercero no. Pregunto por si algún día me diese por comprar los tres se podría o tendría que ser de segunda mano?"
+        ],
+        [
+          "a",
+          "No entiendo muy bien a qué te refieres. Kill la Kill es una serie completa de 3 tomos. No existe ningún otro material publicado en Japón más allá de lo que ya hemos editado nosotros. El tomo 3 está efectivamente agotado en estos momentos. Podría volver a reimprimirse en el futuro, pero tampoco puedo asegurártelo al 100%, ya que la serie tiene bastantes años y no parece haber suficiente demanda como para cubrir los costes fijos que supone realizar una nueva tirada. Pero tampoco es algo escrito en piedra, podría terminar sucediendo. -DANIEL"
+        ],
+        [
+          "q",
+          "–"
         ]
       ]
     }
