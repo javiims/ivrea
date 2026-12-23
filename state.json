@@ -1039,6 +1039,11 @@
       "hash": "c147e42680abc6cada7c794668bc3686f81f5384be06c06a30e3c819d9a537fc",
       "question_hash": "407ea0a2ddedb2c8eccfa760d1086e03d63c7ba15bb5cf790eff12e1bb817ffb",
       "answer_hash": "f17c9907c5442e8f9f459612d6f3d30b088cdedfe1af70c37b2b5b5fe3ac68b8"
+    },
+    "647": {
+      "hash": "8e20345a373b75eddb7e148401153cd82cdc3bac83f8ea2c4646e93ee6788842",
+      "question_hash": "3f3b4c47ade9ace55dadc73c8203caa43491de41d5e2d29ccaacf011ca1fa514",
+      "answer_hash": "9b816e4c8213debe0005f0558ba8206168b05b1b02ffedd7676f3a01b91f1ac9"
     }
   },
   "events": [
@@ -3703,6 +3708,26 @@
         [
           "q",
           "–"
+        ]
+      ]
+    },
+    {
+      "guid": "ivrea:647:8e20345a373b75eddb7e148401153cd82cdc3bac83f8ea2c4646e93ee6788842:2026-12-23T22:58:40.063060+00:00",
+      "id": "647",
+      "kind": "new",
+      "url": "https://www.editorialivrea.com/ESP/preguntas/comment-page-11/#comment-647",
+      "detected": "2026-12-23T22:58:40.063060+00:00",
+      "date": "2026-12-23T22:58:40.063060+00:00",
+      "author": "Nana",
+      "published": "2026-12-23T12:09:25+00:00",
+      "segments": [
+        [
+          "q",
+          "Hola! ¿Podría hacer una sugerencia? Hace un año se estreno el anime de «Kimi to Koete Koi ni Naru» que tiene manga pero en este caso como sugerencia me encantaría que trajeran algún día la precuela, el de los padres del protagonista, el título es «Juujin san to ohana chan» / «hana and the beastman», tiene dos tomos solamente y la secuela de kimi to koete koi ni naru 13 tomos (ya finalizado hace unos dias en Japón)"
+        ],
+        [
+          "a",
+          "¡Sí, claro! Las sugerencias son siempre bienvenidas. Creo que me he liado un poco: ¿te gustaría que publicásemos tanto la serie principal como la precuela, o tu interés está especialmente en esta última? Lo pregunto porque quizá resultaría un poco extraño empezar publicando una precuela que está directamente vinculada a otra serie. De todas formas, tomamos nota de la sugerencia en general. Y si lo que más te interesa es que publiquemos la precuela por encima de la serie principal, ¡cuéntanos por qué! -DANIEL"
         ]
       ]
     }
