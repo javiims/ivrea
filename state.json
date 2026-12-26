@@ -1044,6 +1044,66 @@
       "hash": "8e20345a373b75eddb7e148401153cd82cdc3bac83f8ea2c4646e93ee6788842",
       "question_hash": "3f3b4c47ade9ace55dadc73c8203caa43491de41d5e2d29ccaacf011ca1fa514",
       "answer_hash": "9b816e4c8213debe0005f0558ba8206168b05b1b02ffedd7676f3a01b91f1ac9"
+    },
+    "648": {
+      "hash": "a0ea58195bb60d47bcc795ef27f66d73159bf91cf9e128b5f6a9094f17195109",
+      "question_hash": "7d317eed7e3982b1afcb2fc00a5f9c8b9a7e68a0c343617bf117c5148e561d9c",
+      "answer_hash": "2b16f0ac4eb625dc882f6461c4d0f5f43e21c8726a22236df1e2318043864dae"
+    },
+    "649": {
+      "hash": "20518d2f3c40bd0f7d8088f779119903ab4c489ccf414f499146566f9e9f4d4b",
+      "question_hash": "c606a56e3b7fd86214213440c7dccbb2ab5f66a316604a091cd8a054a91f96c1",
+      "answer_hash": "68b5c0c473f367b1f029afbf29c949b5fa364326d1cc13aec75a0dc02fb186ba"
+    },
+    "650": {
+      "hash": "f2edcf06a028ed97dab9110e2b532494279130dd8fb52c2c358eb04801e8a3cd",
+      "question_hash": "b182095946f057b561cc9cd87f4eb20a2e0185a52e560f43df6da87f0da27aa4",
+      "answer_hash": "f110e0716a80b5a72408dc6512e1aff517a07efa49b70b38eb3c4d4b574eb68b"
+    },
+    "651": {
+      "hash": "d061070c56dc4a4d0470654869a1cf7a16479d8da96ff7014946da7f268639c4",
+      "question_hash": "ed9bd17b42b47441971eae08be56ababc869558a4a06a5ea0a34969fa52eed9c",
+      "answer_hash": "46f0069b7c70754aa3ff86cd55392553fde274a9835c124b26cbc04a1651f897"
+    },
+    "652": {
+      "hash": "d657157b97d472cad0e30c81033ef6311819556340759f2f8a5bb7afd28588f3",
+      "question_hash": "667324137b466014f1f44fb34522ed42cf5dfa3964608c554ac8ef0d5be997ea",
+      "answer_hash": "5cfc2a96c5f5e8f196852303bb64a1e5f01386ea104414fd47d0fe6b2d09f172"
+    },
+    "653": {
+      "hash": "4ff8d6420763b9e7f806cde28171b461a3c7495d4ef047a672976b4395876bdf",
+      "question_hash": "ae480bf8f2d3b20204bd4821d17b1a8c9052560daac232f184a16e5f8c0a4c49",
+      "answer_hash": "f2220caa9589675b801e27c9a64e7e5731ef125acffc7baeb296fe78799ae880"
+    },
+    "654": {
+      "hash": "8aabd757bfc133d2ef897c9bb56b995ab43ea87bb1e3028bff8b0a8c16d7add7",
+      "question_hash": "a7ba64203664368d3a5ea228cd471cb55855a8e672374feadbda059b889f64a0",
+      "answer_hash": "12097b9943fc9ad3c4093d644d63ade49280aac1b4ea57f01f9a6516252845ed"
+    },
+    "655": {
+      "hash": "1a63c202bd45c001ceaabcb637cb417ab30cb4e9fc891f17e533788515b51470",
+      "question_hash": "7dba51f4364c70475171bb8204671c03a90280e48eadd984bd6f48457f138102",
+      "answer_hash": "098664bb792fb817d3376c731e99c7afeac1aefe78ee5de7f3de73089a4a8390"
+    },
+    "656": {
+      "hash": "6b23eaa3e8e63a85d9fc32e67efaf3b0f9119de30b7a01d6404be63edd1df88b",
+      "question_hash": "43b3c178a8648b38bb42c34c546fd2e08f4a6824a538a639d7b667ee8d6d6a31",
+      "answer_hash": "36aee8d73b4dfb78e03f4984ce36ea80a2a27ae6432fff6ed5d414e39bc768ce"
+    },
+    "657": {
+      "hash": "d6e8ace6af110977ad20739b65875d96ff29566852b2004c01cdb86e6ef2f1b4",
+      "question_hash": "de36edad587cf9308ebf8df9fda1e78816f0bfcd43965a6a1a55aefa39b34b3c",
+      "answer_hash": "c986372bbf1e03a6454740db8e06c6c232e9da5a7eff24c9eb3612dfe548fc14"
+    },
+    "658": {
+      "hash": "daba223f1580d6917c6db17caceac43ba5ca5bafb134e1964766a7eb4aa5ad8c",
+      "question_hash": "7d6d378d30f2d917c17fd903396b4071bef0fdc6d3a1fdd159e97b788fad544d",
+      "answer_hash": "0711a01f692409faf13dfa0862aba95dc12cfea06eaedc7722e3dc30c5604ef8"
+    },
+    "660": {
+      "hash": "a4ad5707d23122179b5a38bb1ee70eeca88965598d92e7bf7864e55b64dfa347",
+      "question_hash": "28370ed537d992a4aaaab86e13bcf400e6f6915b8f3f396053c36618aa59bbf0",
+      "answer_hash": "1ad195bb4a946abfd74f48de97bc8392e5deff618d66142cb01de3a9fc24860f"
     }
   },
   "events": [
@@ -3728,6 +3788,246 @@
         [
           "a",
           "¡Sí, claro! Las sugerencias son siempre bienvenidas. Creo que me he liado un poco: ¿te gustaría que publicásemos tanto la serie principal como la precuela, o tu interés está especialmente en esta última? Lo pregunto porque quizá resultaría un poco extraño empezar publicando una precuela que está directamente vinculada a otra serie. De todas formas, tomamos nota de la sugerencia en general. Y si lo que más te interesa es que publiquemos la precuela por encima de la serie principal, ¡cuéntanos por qué! -DANIEL"
+        ]
+      ]
+    },
+    {
+      "guid": "ivrea:648:a0ea58195bb60d47bcc795ef27f66d73159bf91cf9e128b5f6a9094f17195109:2026-12-26T05:55:55.455754+00:00",
+      "id": "648",
+      "kind": "new",
+      "url": "https://www.editorialivrea.com/ESP/preguntas/comment-page-11/#comment-648",
+      "detected": "2026-12-26T05:55:55.455754+00:00",
+      "date": "2026-12-26T05:55:55.455754+00:00",
+      "author": "Molis",
+      "published": "2026-12-23T20:57:52+00:00",
+      "segments": [
+        [
+          "q",
+          "hola, cuando vais a poder completar la coleccion de Saint Seiya: Episode G Assassin? quedan unos 11 tomos estancados desde el 2018"
+        ],
+        [
+          "a",
+          "La serie está pausada debido a sus escasísimas ventas. Como ya hemos comentado en muchas otras ocasiones en esta sección, Episode G Assassin no funcionó porque es una continuación directa de Episode G, publicada en su día por la desaparecida Glénat. Al no estar ya disponibles los tomos de la edición original, muy poca gente se ha animado a leer Assassin haciéndola inviable. Por tanto, lo ideal para retomar Assassin sería reeditar primero Episode G. Es algo que estamos valorando actualmente y que dependerá de cómo evolucionen las ventas de The Lost Canvas y The Lost Canvas Gaiden. -DANIEL"
+        ]
+      ]
+    },
+    {
+      "guid": "ivrea:649:20518d2f3c40bd0f7d8088f779119903ab4c489ccf414f499146566f9e9f4d4b:2026-12-26T05:55:55.455754+00:00",
+      "id": "649",
+      "kind": "new",
+      "url": "https://www.editorialivrea.com/ESP/preguntas/comment-page-11/#comment-649",
+      "detected": "2026-12-26T05:55:55.455754+00:00",
+      "date": "2026-12-26T05:55:55.455754+00:00",
+      "author": "Cristina",
+      "published": "2026-12-23T19:00:31+00:00",
+      "segments": [
+        [
+          "q",
+          "Ojalá os plantearais licenciar ENNEAD, de Mojito. La versión +18\nEs un manhwa BL basado en la mitología egipcia, muy popular y con un fandom bastante grande."
+        ],
+        [
+          "a",
+          "Gracias por la sugerencia. -DANIEL"
+        ]
+      ]
+    },
+    {
+      "guid": "ivrea:650:f2edcf06a028ed97dab9110e2b532494279130dd8fb52c2c358eb04801e8a3cd:2026-12-26T05:55:55.455754+00:00",
+      "id": "650",
+      "kind": "new",
+      "url": "https://www.editorialivrea.com/ESP/preguntas/comment-page-11/#comment-650",
+      "detected": "2026-12-26T05:55:55.455754+00:00",
+      "date": "2026-12-26T05:55:55.455754+00:00",
+      "author": "Carlos",
+      "published": "2026-12-23T18:08:40+00:00",
+      "segments": [
+        [
+          "q",
+          "Hola!\n\nQuería saber cómo está la situación con Zetsuen no Tempest y si tenéis alguna idea aproximada de cuándo vais a publicar los tomos que faltan. Han pasado muchos años, y la verdad es que me gustaría completar la colección.\nMuchas gracias!"
+        ],
+        [
+          "a",
+          "Esperemos poder hacerlo este 2027, crucemos los dedos. -DANIEL"
+        ]
+      ]
+    },
+    {
+      "guid": "ivrea:651:d061070c56dc4a4d0470654869a1cf7a16479d8da96ff7014946da7f268639c4:2026-12-26T05:55:55.455754+00:00",
+      "id": "651",
+      "kind": "new",
+      "url": "https://www.editorialivrea.com/ESP/preguntas/comment-page-11/#comment-651",
+      "detected": "2026-12-26T05:55:55.455754+00:00",
+      "date": "2026-12-26T05:55:55.455754+00:00",
+      "author": "Alejandro",
+      "published": "2026-12-23T22:17:42+00:00",
+      "segments": [
+        [
+          "q",
+          "Holaa! Estoy disfrutando un montón con la edición de Shaman King Flowers y dado que es de mis series favoritas y quiero continuarla en físico quiero preguntar, sigue habiendo interés en continuar con Shaman king SuperStar más adelante? No os pido fecha ni nada, solo saber si sigue en el radar. ¡Un saludo!"
+        ],
+        [
+          "a",
+          "No es imposible que llegue en 2027, pero dependerá de cómo evolucionen las ventas de los títulos que hemos publicado recientemente como Flowers durante los próximos meses. Saludos y felices fiestas. -DANIEL"
+        ]
+      ]
+    },
+    {
+      "guid": "ivrea:652:d657157b97d472cad0e30c81033ef6311819556340759f2f8a5bb7afd28588f3:2026-12-26T05:55:55.455754+00:00",
+      "id": "652",
+      "kind": "new",
+      "url": "https://www.editorialivrea.com/ESP/preguntas/comment-page-11/#comment-652",
+      "detected": "2026-12-26T05:55:55.455754+00:00",
+      "date": "2026-12-26T05:55:55.455754+00:00",
+      "author": "Alga",
+      "published": "2026-12-24T00:16:46+00:00",
+      "segments": [
+        [
+          "q",
+          "Hola, enhorabuena por la presentación de novedades, muy buenas licencias y fue muy entretenida. Querría preguntarles si al publicar la Perfect Edition de Vagabond se dejará de dar soporte a la edición normal (en el sentido de reimpresiones), ya que algunos la tendrán empezada pero sin terminar (yo) o preferirán el formato. De paso recomendar el rescate de Houseki no Kuni de Haruko Ichikawa y también 25-ji no Vacances y Mushi to Uta de la misma autora."
+        ],
+        [
+          "a",
+          "Me alegra que te haya resultado entretenido nuestro programa de presentación de licencias, con sus reels explicativos y anécdotas sobre las negociaciones. Quien tenga interés puede verlo aquí: https://www.youtube.com/watch?v=i9igPraoXes\nRespecto a Vagabond, la idea es que ambas ediciones puedan convivir. Seguiremos reimprimiendo los tomos de la edición normal y, cuando se publiquen nuevos tomos en Japón, también los editaremos en ese mismo formato. Sería un despropósito hacerlo de otra manera, ya que mucha gente tiene la edición original o incluso ha empezado a coleccionarla recientemente, puesto que sigue vendiendo muy bien. ¡Gracias por las sugerencias! -DANIEL"
+        ]
+      ]
+    },
+    {
+      "guid": "ivrea:653:4ff8d6420763b9e7f806cde28171b461a3c7495d4ef047a672976b4395876bdf:2026-12-26T05:55:55.455754+00:00",
+      "id": "653",
+      "kind": "new",
+      "url": "https://www.editorialivrea.com/ESP/preguntas/comment-page-11/#comment-653",
+      "detected": "2026-12-26T05:55:55.455754+00:00",
+      "date": "2026-12-26T05:55:55.455754+00:00",
+      "author": "Jorge",
+      "published": "2026-12-24T07:48:35+00:00",
+      "segments": [
+        [
+          "q",
+          "¡Hola, buenas!\n\nLo primero de todo, enhorabuena por las licencias. ¡Fijo que caen siete!\n\nTengo algunas consultas:\n\nLa primera es sobre la licencia del Gaiden de The Lost Canvas. Ahora que estamos cerca de cerrar la serie, imagino que las ventas habrán ido lo suficientemente bien como para haber licenciado el spinoff. ¿Podría valorarse traer alguna otra serie como el episodio G? ¿Intentaron pujar por rerise of Poseidon?\n\nLa segunda es sobre la traducción del título de Kenichi (¡GRACIAS INFINITAS POR LA LICENCIA!). Sabiendo que se le conoce como “el discípulo más fuerte de la historia” y que, al parecer, esa sería la traducción literal, ¿cómo se ha decidido utilizar “del mundo” en su lugar?\n\n¡Muchas gracias y felices fiestas!"
+        ],
+        [
+          "a",
+          "Si, una vez finalizada la publicación de Saint Seiya: The Lost Canvas Gaiden, sus ventas han sido buenas, valoraremos una posible reedición de Episode G por parte de Ivrea. Esto nos permitiría hacer viable su continuación directa, Episode G Assassin, cuyas ventas se han visto perjudicadas porque la serie original, Episode G, fue publicada por Glenat-EDT que acabó cerrando y cuyos tomos dejaron de estar disponibles. Respecto a Rerise of Poseidon, por supuesto que nos habría gustado publicarla (de hecho, la filial argentina de Ivrea ya la está publicando allí y el primer tomo ha salido esta misma semana). Sin embargo, parece que Akita está siguiendo una estrategia de repartir las licencias de Saint Seiya entre nosotros y Planeta. A ellos les habían licenciado Final Edition, mientras que a nosotros nos habían dado Next Dimension y The Lost Canvas. En este caso, para equilibrar el número de series de cada editorial, parece que han optado por darle Rerise a Planeta. En cuanto a lo que preguntas de Kenichi, la verdad es que, cuando nos lo han pedido en ferias, la mayoría de las veces ha sido como «el mejor del mundo», y de ahí que nos decantáramos por esa opción. En cualquier caso, como giro idiomático, «del mundo» suele utilizarse como sinónimo de «de todos los tiempos» o «de la historia», así que, en realidad, no supone ninguna diferencia. ¡Felices fiestas a ti también y muchas gracias por escribirnos! -DANIEL"
+        ]
+      ]
+    },
+    {
+      "guid": "ivrea:654:8aabd757bfc133d2ef897c9bb56b995ab43ea87bb1e3028bff8b0a8c16d7add7:2026-12-26T05:55:55.455754+00:00",
+      "id": "654",
+      "kind": "new",
+      "url": "https://www.editorialivrea.com/ESP/preguntas/comment-page-11/#comment-654",
+      "detected": "2026-12-26T05:55:55.455754+00:00",
+      "date": "2026-12-26T05:55:55.455754+00:00",
+      "author": "Patricia",
+      "published": "2026-12-24T09:33:17+00:00",
+      "segments": [
+        [
+          "q",
+          "On the way to meet mom está previsto que se publique con una edición especial como en otros países?"
+        ],
+        [
+          "a",
+          "En principio, no. Aunque nunca se puede descartar del todo. ¿Qué edición especial de otro país te ha gustado y cuánto estarías dispuesto a pagar por una posible edición española similar? -DANIEL"
+        ]
+      ]
+    },
+    {
+      "guid": "ivrea:655:1a63c202bd45c001ceaabcb637cb417ab30cb4e9fc891f17e533788515b51470:2026-12-26T05:55:55.455754+00:00",
+      "id": "655",
+      "kind": "new",
+      "url": "https://www.editorialivrea.com/ESP/preguntas/comment-page-11/#comment-655",
+      "detected": "2026-12-26T05:55:55.455754+00:00",
+      "date": "2026-12-26T05:55:55.455754+00:00",
+      "author": "Rubén",
+      "published": "2026-12-24T09:39:00+00:00",
+      "segments": [
+        [
+          "q",
+          "Boofff muchas gracias por las licencias, todas interesantes, se viene esa edición de Vagabond, Kenichi voy a apoyarlo 🙂 y mola eso de que el autor nos vaya a hacer un dibujo especial 😆, me alegra mucho que traigan más Paru Itagaki, me gusta mucho la autora, espero que se animen también con su otra obra Taika no Risei : )"
+        ],
+        [
+          "a",
+          "Gracias por tu comentario. ¡Nos hace mucha ilusión que te hayan gustado los anuncios! -DANIEL"
+        ]
+      ]
+    },
+    {
+      "guid": "ivrea:656:6b23eaa3e8e63a85d9fc32e67efaf3b0f9119de30b7a01d6404be63edd1df88b:2026-12-26T05:55:55.455754+00:00",
+      "id": "656",
+      "kind": "new",
+      "url": "https://www.editorialivrea.com/ESP/preguntas/comment-page-11/#comment-656",
+      "detected": "2026-12-26T05:55:55.455754+00:00",
+      "date": "2026-12-26T05:55:55.455754+00:00",
+      "author": "juan",
+      "published": "2026-12-24T13:09:27+00:00",
+      "segments": [
+        [
+          "q",
+          "¡Hola, Ivrea! Quería proponeros la licencia de Usogui, de Toshio Sako.\n\nEs uno de los grandes mangas seinen que todavía no tenemos publicados en España.\n\nCreo que tendría un público potencial entre los lectores de obras como Liar Game, One Outs, Kaiji y Tomodachi Game. Además, su reciente licencia en Francia demuestra que existe interés por llevar esta obra a otros mercados europeos.\n\nMe encantaría poder disfrutar de una edición española oficial. ¡Ojalá os animéis a traerla algún día! Muchas gracias por vuestro trabajo."
+        ],
+        [
+          "a",
+          "Muchas gracias por escribir y sugerir. -DANIEL"
+        ]
+      ]
+    },
+    {
+      "guid": "ivrea:657:d6e8ace6af110977ad20739b65875d96ff29566852b2004c01cdb86e6ef2f1b4:2026-12-26T05:55:55.455754+00:00",
+      "id": "657",
+      "kind": "new",
+      "url": "https://www.editorialivrea.com/ESP/preguntas/comment-page-11/#comment-657",
+      "detected": "2026-12-26T05:55:55.455754+00:00",
+      "date": "2026-12-26T05:55:55.455754+00:00",
+      "author": "Javier",
+      "published": "2026-12-24T13:38:43+00:00",
+      "segments": [
+        [
+          "q",
+          "¿Os habéis planteado publicar en digital vuestras ediciones españolas de webtoons y manhwas, además de en papel?\n\nMe interesa mucho The Greatest Estate Developer: El mejor ingeniero del mundo, pero seguir varias colecciones largas en papel se me hace caro. Por ejemplo, una serie de 20 tomos a 18 € por tomo sale por 360 €.\n\nEn mi caso, lo que me interesa es leer vuestra traducción oficial para España. Si la ofrecierais en digital a un precio bastante más bajo que el de la edición en papel, sí pagaría por leerla. ¿Es un formato que os planteáis ofrecer?\n\nGracias."
+        ],
+        [
+          "a",
+          "Todas las editoriales que se han aventurado en el mundo del cómic y el manga digital en español han tenido resultados muy malos en ventas y han perdido bastante pasta. Por eso, no tenemos planes de entrar en ese mercado ni a corto ni a medio plazo. Más suicida todavía sería hacerlo con webtoons, que ya están disponibles online para leer en formato vertical y, en su mayoría, de forma gratuita. Lo que busca la gente y por lo que está dispuesta a pagar es precisamente una buena edición física, no una edición digital que puede conseguir gratis en la editorial coreana o, si deja de estar disponible gratuitamente, mediante la piratería. Por otra parte, creo que haces unos cálculos un tanto enrevesados. Hablas de una serie que se publicará a lo largo de varios años, redondeas al alza el número de tomos (que serán 18, no 20) y planteas el escenario como si tuvieras que pagar todos de golpe el primer día. Pero la realidad es que difícilmente publicaremos más de 5 tomos al año.\nSi pagar 18 euros (lo que viene a costar un menú del día más un par de cervezas luego, básicamente) cada dos o tres meses te parece demasiado, mi intuición me dice que tampoco habría muchas posibilidades de ofrecerte una edición digital a un precio lo suficientemente bajo como para que estuvieras dispuesto a pagar por ella. -LEANDRO"
+        ]
+      ]
+    },
+    {
+      "guid": "ivrea:658:daba223f1580d6917c6db17caceac43ba5ca5bafb134e1964766a7eb4aa5ad8c:2026-12-26T05:55:55.455754+00:00",
+      "id": "658",
+      "kind": "new",
+      "url": "https://www.editorialivrea.com/ESP/preguntas/comment-page-11/#comment-658",
+      "detected": "2026-12-26T05:55:55.455754+00:00",
+      "date": "2026-12-26T05:55:55.455754+00:00",
+      "author": "HezPue",
+      "published": "2026-12-25T09:19:06+00:00",
+      "segments": [
+        [
+          "q",
+          "Hola!! Tenéis previsto sacar a lo largo del 2027 la continuación de Shaman King? O alguno de sus spin off? Muchas gracias"
+        ],
+        [
+          "a",
+          "¿A qué te refieres exactamente con una continuación de Shaman King? ¿A Shaman King: The Super Star? Es la serie secuela que estamos valorando actualmente. No es imposible que llegue en 2027, pero dependerá de cómo evolucionen las ventas de los títulos que hemos publicado recientemente durante los próximos meses. La publicación de otros spin-offs sería algo que solo nos plantearíamos si antes publicamos The Super Star. ¡Un saludo! -DANIEL"
+        ]
+      ]
+    },
+    {
+      "guid": "ivrea:660:a4ad5707d23122179b5a38bb1ee70eeca88965598d92e7bf7864e55b64dfa347:2026-12-26T05:55:55.455754+00:00",
+      "id": "660",
+      "kind": "new",
+      "url": "https://www.editorialivrea.com/ESP/preguntas/comment-page-11/#comment-660",
+      "detected": "2026-12-26T05:55:55.455754+00:00",
+      "date": "2026-12-26T05:55:55.455754+00:00",
+      "author": "José",
+      "published": "2026-12-25T18:44:58+00:00",
+      "segments": [
+        [
+          "q",
+          "Hola Ivrea,\n\nTengo algún tomo pendiente de Welcome to the NHK y veo que el tomo 1 no está disponible ni en La Comiquería ni en Amazon ni en FNAC ni en Todos tus Libros. ¿Es algo puntual de ese tomo y habrá reimpresión en el futuro? Al ser una serie ya con sus años y creo que no muy masiva me da miedo que un día dejen de estar disponibles los que me faltan también.\n\nSaludos y gracias por mantener esta sección todos estos años."
+        ],
+        [
+          "a",
+          "Welcome to the NHK se publicó hace ya 20 años (¡dos décadas! De hecho, muchos de los lectores de manga de hoy ni siquiera habían nacido entonces). Así que es perfectamente normal que a estas alturas ya no esté disponible. Al fin y al cabo, no estamos hablando de un gran clásico atemporal, sino de una serie más entre los miles que se publican. Completamente descatalogada en Japón además. Seguimos conservando los derechos, por lo que una posible reimpresión de sus agotados no está completamente descartada. Sin embargo, no tenemos previsto que vaya a producirse a corto plazo. Solo son 8 tomos y ya tienen 20 años: si te faltan algunos de los que todavía están disponibles, yo que tú intentaría conseguirlos cuanto antes… -DANIEL"
         ]
       ]
     }
